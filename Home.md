@@ -8,9 +8,11 @@ This page provides an overview of pwdb, a database of simulated pulse waves. Fur
 
 3. <a href="#how_design">How is pwdb designed?
 
-4. <a href="#how_more">How can I find out more?
+4. <a href="#where_download">Where can I download the database?
 
-5. <a href="#what_not">What does pwdb not do?
+5. <a href="#how_more">How can I find out more?
+
+6. <a href="#what_not">What does pwdb not do?
 
 <a name="what_is" />
 
