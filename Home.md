@@ -34,7 +34,9 @@ A key feature of the database is that a novel approach was used to simulate phot
 
 ## How can I find out more?
 
-This Wiki acts as a user manual for the Pulse Wave Database. The rest of the manual can be accessed via the links on the right-hand side.
+See the [article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) describing the Pulse Wave Database for a detailed overview of the science behind it.
+
+This Wiki acts as a user manual for the Pulse Wave Database, providing additional technical details. The rest of the manual can be accessed via the links on the right-hand side.
 
 Additional information is available on the wider [Pulse Wave Database project](http://peterhcharlton.github.io/pwdb/) webpages. They contain links to publications describing the use of pwdb.
 
