@@ -15,6 +15,8 @@ You will need the following in order to re-produce the literature review:
 
 The raw data file and the Matlab &reg; script will be provided as supplementary material in the [article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) describing the Pulse Wave Database. These two files should be located in the same directory.
 
+If you do not have a Matlab &reg; installation, then you can still access the raw data, which is in tab-delimited format.
+
 ## Steps
 
 Take the following steps to reproduce the review:
