@@ -6,4 +6,4 @@ Reproducing the PW Database
 * [Running the Simulations](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations)
 * [Extracting the Database](https://github.com/peterhcharlton/pwdb/wiki/Extracting-the-Database)
 * [Analysing the Pulse Waves](https://github.com/peterhcharlton/pwdb/wiki/Analysing-the-Pulse-Waves)
-* [Reproducing the Case Studies](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Case-Studies)
+* [Reproducing Case Studies](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Case-Studies)
