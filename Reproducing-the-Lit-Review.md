@@ -13,7 +13,13 @@ You will need the following in order to re-produce the literature review:
 - The Matlab &reg; script to extract the raw data from this file and perform the analysis: *pwdb_changes_with_age_analysis.m*
 - An installation of Matlab &reg;
 
-Both files should be located in the same directory.
+The raw data file and the Matlab &reg; script will be provided as supplementary material in the [article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) describing the Pulse Wave Database. These two files should be located in the same directory.
 
 ## Steps
 
+Take the following steps to reproduce the review:
+1. Open *pwdb_changes_with_age_analysis.m* in Matlab &reg;.
+2. Run *pwdb_changes_with_age_analysis.m* using the following command:
+```
+[results_table] = pwdb_changes_with_age_analysis;
+```
