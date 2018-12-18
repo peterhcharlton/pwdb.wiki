@@ -24,6 +24,8 @@ Take the following steps to generate the input files:
    - **pwdb**: Generates the [Pulse Wave Database](https://peterhcharlton.github.io/pwdb/pwdb.html), containing 4,374 virtual subjects, and representative of a sample of healthy adults.
    - **independent_variations**: Generates a database of 258 virtual subjects, in which cardiovascular parameters were varied independently at each age, rather than in combination with each other. This is similar to the [Preliminary Pulse Wave Database](https://peterhcharlton.github.io/pwdb/ppwdb.html).
    - **initial_simulations**: Generates a set of 21 virtual subjects, each aged 25 years, in which 10 input parameters were each varied independently by ± 1 SD from their mean values.
+   - **baseline_subject**: a single virtual subject: the baseline 25-year old subject.
+   - **baseline_subjects_at_each_age**: 6 virtual subjects, the baseline subjects at each age: 25, 35, 45, 55, 65 and 75 years old.
 4. Run the script using the following command:
 ```
 [parameters] = calculate_pwdb_input_parameters;
