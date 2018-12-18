@@ -21,8 +21,8 @@ Take the following steps to generate the input files:
 1. Open the *calculate_pwdb_input_parameters.m* script in Matlab &reg;.
 2. This script contains several functions. Navigate to the *setup_up* function, and adjust *up.savefolder* to the path of the directory where you would like the input parameters file to be saved.
 3. Adjust the database configuration, specfied by *up.db_config* in the *setup_up* function, to your needs. the options are:
-- a
-- b
+   - a
+   - b
 4. Run the script using the following command:
 ```
 [parameters] = calculate_pwdb_input_parameters;
