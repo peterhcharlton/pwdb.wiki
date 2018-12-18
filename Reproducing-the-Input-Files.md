@@ -21,8 +21,9 @@ Take the following steps to generate the input files:
 1. Open the *calculate_pwdb_input_parameters.m* script in Matlab &reg;.
 2. This script contains several functions. Navigate to the *setup_up* function, and adjust *up.savefolder* to the path of the directory where you would like the input parameters file to be saved.
 3. Adjust the database configuration, specfied by *up.db_config* in the *setup_up* function, to your needs. the options are:
-   - a
-   - b
+   - **pwdb**: Generates the [Pulse Wave Database](https://peterhcharlton.github.io/pwdb/pwdb.html), containing 4,374 virtual subjects, and representative of a sample of healthy adults.
+   - **independent_variations**: Generates a database of 258 virtual subjects, in which cardiovascular parameters were varied independently at each age, rather than in combination with each other. This is similar to the [Preliminary Pulse Wave Database](https://peterhcharlton.github.io/pwdb/ppwdb.html).
+   - **initial_simulations**: Generates a set of 21 virtual subjects, each aged 25 years, in which 10 input parameters were each varied independently by +/- 1 SD from their mean values.
 4. Run the script using the following command:
 ```
 [parameters] = calculate_pwdb_input_parameters;
