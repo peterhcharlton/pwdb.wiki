@@ -11,6 +11,8 @@ The review is described in full in the accompanying [article](https://peterhchar
 You will need the following in order to re-produce the literature review:
 - The file containing raw data extracted from the reviewed articles: *pwdb_changes_with_age_review.txt*
 - The Matlab &reg; script to extract the raw data from this file and perform the analysis: *pwdb_changes_with_age_analysis.m*
+- An installation of Matlab &reg;
+
 Both files should be located in the same directory.
 
 ## Steps
