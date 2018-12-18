@@ -17,7 +17,11 @@ If you do not have a Matlab &reg; installation, then you can still access the ar
 
 ## Steps
 
-Take the following steps to generate the input files:
+The process of generating the input files consists of two tasks. Firstly, the input parameters for each virtual subject are calculated. Secondly, these input files for each virtual subject are created using these input parameters.
+
+### Calculating Input Parameters
+
+Take the following steps to calculate the input parameters:
 1. Open the *calculate_pwdb_input_parameters.m* script in Matlab &reg;.
 2. This script contains several functions. Navigate to the *setup_up* function, and adjust *up.savefolder* to the path of the directory where you would like the input parameters file to be saved.
 3. Adjust the database configuration, specfied by *up.db_config* in the *setup_up* function, to your needs. the options are:
@@ -31,3 +35,8 @@ Take the following steps to generate the input files:
 [parameters] = calculate_pwdb_input_parameters;
 ```
 5. This will produce a variable in the Matlab &reg; Workspace named *parameters*. This contains the input parameters required to generate Nektar1D input files for each of the virtual subjects.
+
+### Generating Input Files
+
+Take the following steps to generate the input files:
+1. Open the *calculate_pwdb_input_parameters.m* script in Matlab &reg;.
