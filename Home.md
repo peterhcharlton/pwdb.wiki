@@ -32,11 +32,21 @@ pwdb was designed by adjusting the cardiovascular parameters of a computational 
 
 A key feature of the database is that a novel approach was used to simulate photoplethysmogram (PPG) pulse waves, which are commonly acquired by smart wearables such as fitness bands. Consequently, it can be used to refine algorithms for use with modern smart wearables.
 
+<a name="where_download" />
+
+## Where can I download the database?
+
+The database will be made available [here](https://peterhcharlton.github.io/pwdb/datasets.html).
+
+This Wiki acts as a user manual for the Pulse Wave Database, providing additional technical details. The rest of the manual can be accessed via the links on the right-hand side.
+
+Additional information is available on the wider [Pulse Wave Database project](http://peterhcharlton.github.io/pwdb/) webpages. They contain links to publications describing the use of pwdb.
+
 <a name="how_more" />
 
 ## How can I find out more?
 
-See the [article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) describing the Pulse Wave Database for a detailed overview of the science behind it.
+See the [article (in preparation)](https://peterhcharlton.github.io/pwdb/pwdb_article.html) describing the Pulse Wave Database for a detailed overview of the science behind it.
 
 This Wiki acts as a user manual for the Pulse Wave Database, providing additional technical details. The rest of the manual can be accessed via the links on the right-hand side.
 
