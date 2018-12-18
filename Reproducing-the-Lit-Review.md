@@ -23,4 +23,4 @@ Take the following steps to reproduce the review:
 ```
 [results_table] = pwdb_changes_with_age_analysis;
 ```
-3. This will produce a table in the Matlab &reg; Workspace called `results_table`. This contains the results of the literature review.
+3. This will produce a table in the Matlab &reg; Workspace called *results_table*. This contains the results of the literature review.
