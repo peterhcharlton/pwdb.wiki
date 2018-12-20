@@ -22,3 +22,13 @@ As stated on the [Haemod Research Group website](http://haemod.uk/nektar), "Nekt
 
 ### Running the Simulations
 
+Take the following steps to run the simulations:
+1. Boot Linux
+2. Open a terminal
+3. Set the current directory to that of the shared folder, *e.g.*
+```
+cd <shared folder path>
+```
+where *&lt;shared folder path&gt;* is the path of the shared folder as seen from Linux's perspective.
+4. Use the command `sh launch_starter` to make (and clear any existing contents of) a directory in which to store the files generated whilst running the simulations, and to then copy files from the shared folder into this new directory.
+5. Use the command `sh launch_sims1` to run a batch of simulations.
