@@ -11,6 +11,7 @@ You will need the following in order to generate the input files:
 - The Matlab &reg; script for calculating the input parameters for each of the virtual subjects in the database: *calculate_pwdb_input_parameters.m*
 - The Matlab &reg; script for generating an aortic flow wave for given parameters (such as heart rate and stroke volume): *AorticFlowWave.m*
 - The Matlab &reg; script for generating the input files: *create_pwdb_input_files.m*
+- The Matlab &reg; script for generating input files for a particular simulation: *create_input_files_for_a_simulation.m*
 - An installation of Matlab &reg;
 
 If you do not have a Matlab &reg; installation, then you can still access the arterial network geometry data, which is in tab-delimited format.
