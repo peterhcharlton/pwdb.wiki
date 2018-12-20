@@ -40,7 +40,7 @@ Following this, a clone of the code hosted at BitBucket was made, using login de
 cd ~/home
 sudo hg clone https://<username>@bitbucket.org/JordiAlastruey/nektar
 ```
-(where *&lt;username &rt;* was replaced with my BitBucket username).
+(where *&lt;username &gt;* was replaced with my BitBucket username).
 	
 ### Changing permissions for the Nektar Folder ###
 
