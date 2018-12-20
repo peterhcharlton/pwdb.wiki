@@ -1,1 +1,16 @@
-abc
+# Running the Simulations
+
+## Introduction
+
+This page describes the steps taken to run the simulations using the model of pulse wave propagation, called *[Nektar1D](http://haemod.uk/nektar)*. Having [created the input files](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Input-Files) to the model, the next step was to use these as inputs to the computational model. This was performed in Linux using a series of commands at the terminal.
+
+## Requirements
+
+You will need the following in order to run the simulations:
+- An installation of Nektar1D (usually on a Linux platform)
+- The input files to the simulations, created in the [previous step](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Input-Files).
+- Some time (approximately 1 hour per simulation, although multiple simulations can be run simultaneously if you have access to multiple cores on your computer).
+
+## Steps
+
+### Installing Nektar1D
