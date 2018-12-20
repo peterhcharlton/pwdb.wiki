@@ -18,6 +18,7 @@ You will need the following in order to run the simulations:
 As stated on the [Haemod Research Group website](http://haemod.uk/nektar), "Nektar1D is our in-house code for solving the nonlinear, one-dimensional (1D) equations of blood flow in a given network of compliant vessels subject to boundary and initial conditions". It can be installed using the following steps:
 
 1. Follow the instructions on [this page](http://haemod.uk/nektar) to request the files required to compile Nektar1D.
+
 2. Having obtained the files, you will then need to prepare the Linux installation for Nektar1D (it requires certain packages to be installed in order to be run), and compile the code. A manual with detailed instructions for doing this is available [here](http://haemod.uk/documents/nektar/ReferenceManual.pdf). In addition, I have listed some additional notes on the installation process [here](https://github.com/peterhcharlton/pwdb/wiki/Installing-Nektar1D).
 
 ### Running the Simulations
