@@ -40,7 +40,7 @@ Following this, a clone of the code hosted at BitBucket was made, using login de
 cd ~/home
 sudo hg clone https://<username>@bitbucket.org/JordiAlastruey/nektar
 ```
-(where *&lt;username &gt;* was replaced with my BitBucket username).
+(where *&lt;username&gt;* was replaced with my BitBucket username).
 	
 ### Changing permissions for the Nektar Folder ###
 
@@ -48,7 +48,7 @@ I found that the *Nektar* folder was restricted to the root user, so changed the
 ```
 sudo chown -R <linux username> ~/nektar
 ```
-where <linux username> is replaced with the username used to log in to Linux.
+where *&lt;linux username&gt;* is replaced with the username used to log in to Linux.
 
 ### Preparing to use Nektar 1D ###
 
@@ -67,7 +67,7 @@ default = https://<username>@bitbucket.org/JordiAlastruey/nektar
 [ui]
 username = <username> <<email address>>
 ```
-Again, <username> and <email address> should be replaced with those associated with BitBucket. Note that the email address specified in this text is enclosed in <> brackets.
+Again, *&lt;username&gt;* and *&lt;email address&gt;* should be replaced with those associated with BitBucket. Note that the email address specified in this text is enclosed in <> brackets.
 
 To save the changes I pressed `Esc` then entered: *:wq*.
 
