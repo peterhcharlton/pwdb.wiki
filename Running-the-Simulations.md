@@ -18,7 +18,6 @@ You will need the following in order to run the simulations:
 As stated on the [Haemod Research Group website](http://haemod.uk/nektar), "Nektar1D is our in-house code for solving the nonlinear, one-dimensional (1D) equations of blood flow in a given network of compliant vessels subject to boundary and initial conditions". It can be installed using the following steps:
 
 1. Follow the instructions on [this page](http://haemod.uk/nektar) to request the files required to compile Nektar1D.
-
 2. Having obtained the files, you will then need to prepare the Linux installation for Nektar1D (it requires certain packages to be installed in order to be run), and compile the code. A manual with detailed instructions for doing this is available [here](http://haemod.uk/documents/nektar/ReferenceManual.pdf). In addition, I have listed some additional notes on the installation process [here](https://github.com/peterhcharlton/pwdb/wiki/Installing-Nektar1D).
 
 ### Running the Simulations
@@ -31,6 +30,7 @@ Take the following steps to run the simulations:
 cd <shared folder path>
 ```
 where *&lt;shared folder path&gt;* is the path of the shared folder as seen from Linux's perspective.
+
 4. Use the command `sh launch_starter` to make (and clear any existing contents of) a directory in which to store the files generated whilst running the simulations, and to then copy files from the shared folder into this new directory.
 5. Use the command `sh launch_sims1` to run a batch of simulations.
 6. If you specified to create multiple launch files (as described [here](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Input-Files#generating-input-files)), then you will need to repeat steps 3. and 5. for each of the additional launch files.
