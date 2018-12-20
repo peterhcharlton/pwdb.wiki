@@ -39,4 +39,13 @@ Take the following steps to calculate the input parameters:
 ### Generating Input Files
 
 Take the following steps to generate the input files:
-1. Open the *calculate_pwdb_input_parameters.m* script in Matlab &reg;.
+
+1. Open the *create_pwdb_input_files.m* script in Matlab &reg;.
+2. This script contains several functions. Navigate to the *setup_up* function, and adjust *up.paths.savefolder* to the path of the directory where the input parameters file (named *inputs.mat*) was saved by *calculate_pwdb_input_parameters*.
+3. Also in *setup_up*, change the paths of the folders where temporary files are to be stored whilst running the simulations. These are designed to allow the Nektar1D simulations to be run on a separate computer (i.e. a virtual computer) from that running Matlab. If the simulations are to be run on the same computer as Matlab then simply make *up.paths.Matlab_computer_shared_folder* the same as *up.paths.Nektar_computer_shared_folder*.
+4. Also in *setup_up*, change the number of command files (specified by *up.no_command_files*) to reflect the number of cores to be used to run the simulations. If in doubt, set this to 1.
+5. Run the script using the following command:
+   create_pwdb_input_files
+This will produce: (i) a set of input files which can be used to run Nektar1D simulations; and (ii) files specifying shell script commands, which can be used to run the simulations. They are saved to the directory specified by *up.paths.Matlab_computer_shared_folder*.
+
+
