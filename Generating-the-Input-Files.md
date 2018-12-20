@@ -1,4 +1,4 @@
-# Reproducing the Input Files
+# Generating the Input Files
 
 ## Introduction
 
