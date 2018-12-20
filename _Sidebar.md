@@ -1,4 +1,4 @@
-* [Home](https://github.com/peterhcharlton/pwdb/wiki)
+[**Home**](https://github.com/peterhcharlton/pwdb/wiki)
 
 Reproducing the PW Database
 * [Reproducing the Lit Review](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Lit-Review)
