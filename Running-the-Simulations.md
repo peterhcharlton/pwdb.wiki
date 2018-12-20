@@ -33,7 +33,7 @@ where *&lt;shared folder path&gt;* is the path of the shared folder as seen from
 
 4. Use the command `sh launch_starter` to make (and clear any existing contents of) a directory in which to store the files generated whilst running the simulations, and to then copy files from the shared folder into this new directory.
 5. Use the command `sh launch_sims1` to run a batch of simulations.
-6. If you specified to create multiple launch files (as described [here](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Input-Files#generating-input-files)), then you will need to repeat steps 3. and 5. for each of the additional launch files.
+6. If you specified to create multiple launch files (as described [here](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Input-Files#generating-input-files)), then you will need to repeat steps 2, 3 and 5 for each of the additional launch files. *i.e.* for each additional launch file open a new terminal, set the current directory the shared folder, and run that launch file (*e.g.* `sh launch_sims2`).
 7. Once all of the simulations have been run, then run the command `sh launch_finisher` in one of the terminals to copy the contents of the directory created in step 4. into the shared folder.
 
 The input and output files from the simulations should now be in the shared folder, and therefore visible from the host operating system.
