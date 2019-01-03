@@ -27,7 +27,7 @@ The *CopyFiles* function checks to see whether there are any files in the shared
 - If there are files in the shared folder, then the script assumes that these are simulation files which haven't yet been extracted. In this case, it copies all the files into a new subfolder within the shared folder. This subfolder is named *pwdb_#*, where *#* is the number assigned to this pulse wave database. This will be *1* unless simulation files have previously been copied across, in which case the pwdb is named using the next number available.
 - If there aren't files in the shared folder, then the script assumes that files have already been copied across, and it continues for the most recent pwdb (*i.e.* the one with the highest number).
 
-### Importing output pulse wave data
+### Importing pulse wave data
 
 The *ConvertHistoryFiles* function imports data from history (*.his*) and lumped parameter (*.lum*) files into Matlab &reg; format. These data include the simulated pulse waves.
 
