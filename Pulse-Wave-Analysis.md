@@ -1,4 +1,4 @@
-# Analysing the Pulse Waves
+# Pulse Wave Analysis
 
 ## Introduction
 
