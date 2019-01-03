@@ -32,7 +32,11 @@ The *CopyFiles* function checks to see whether there are any files in the shared
 
 The *ConvertHistoryFiles* function imports data from history (*.his*) and lumped parameter (*.lum*) files into Matlab &reg; format. These data include the simulated pulse waves.
 
+### Importing arterial system characteristics data
+
+The *import_system_chars* function imports arterial system characteristics data (such as total compliance, peripheral vascular resistance, and the systemic time constant).
+
 ### Collating input and output data
 
-The *collate_input_and_output_data* function imports data from history (*.his*) and lumped parameter (*.lum*) files into Matlab &reg; format. These data include the simulated pulse waves. It also estimates PPG pulse waves from the simulated waves.
+The *collate_input_and_output_data* function imports data from history (*.his*) and lumped parameter (*.lum*) files. These data include the simulated pulse waves. It also estimates PPG pulse waves from the simulated waves.
 
