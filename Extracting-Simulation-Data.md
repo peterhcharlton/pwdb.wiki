@@ -9,8 +9,7 @@ This page describes the steps taken to extract simulation data from the text fil
 You will need the following in order to extract the simulation data:
 - The files produced by the simulations, which should be stored in the shared folder (as described in the [previous step](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations#running-the-simulations-1)).
 - The Matlab &reg; script for extracting the simulation data: *extract_pwdb_simulation_data.m*
-- The Matlab &reg; script for importing History (*.his*) file data into Matalb &reg;: *AorticFlowWave.m*
-- The Matlab &reg; script for generating the input files: *ConvertHistoryFiles.m*
+- The Matlab &reg; script for importing History (*.his*) file data into Matalb &reg;: *ConvertHistoryFiles.m*
 - An installation of Matlab &reg;
 
 ## Steps
