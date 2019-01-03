@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This page describes the steps taken to extract simulation data from the text files produced by the simulations. Data were extracted by importing them into Matlab &reg;, and then saving them in Matlab &reg; format files. 
+This page describes the steps taken to extract simulation data from the text files produced by the simulations. Data were extracted by importing them into Matlab &reg;, and then saving them in a Matlab &reg; file called *collated_data*. 
 
 ## Requirements
 
