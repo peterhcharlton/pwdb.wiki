@@ -34,4 +34,5 @@ The *ConvertHistoryFiles* function imports data from history (*.his*) and lumped
 
 ### Collating input and output data
 
-The *collate_input_and_output_data* function imports data from history (*.his*) and lumped parameter (*.lum*) files into Matlab &reg; format. These data include the simulated pulse waves.
+The *collate_input_and_output_data* function imports data from history (*.his*) and lumped parameter (*.lum*) files into Matlab &reg; format. These data include the simulated pulse waves. It also estimates PPG pulse waves from the simulated waves.
+
