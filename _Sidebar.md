@@ -11,7 +11,7 @@
 [**Reproducing the Analysis**](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Analysis)
 
 [**Reproducing the Case Studies**](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Case-Studies)
-1. Contribution of Middle Arteries
-2. Determinants of PP Amplification
-3. Estimating Cardiac Output
-4. Assessing Aortic Stiffness 
+1. Middle Arteries
+2. PP Amplification
+3. Cardiac Output
+4. Aortic Stiffness 
