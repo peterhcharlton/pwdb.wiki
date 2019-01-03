@@ -7,7 +7,7 @@ This page describes the steps taken to export the pulse wave database into sever
 ## Requirements
 
 You will need the following in order to export the database:
-- The files produced in the previous two steps [extracting data](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data) and [analysing pulse waves](https://github.com/peterhcharlton/pwdb/wiki/Analysing-the-Pulse-Waves): *collated_data.mat*, *haemodynamic_params.mat*, and *pulse_wave_params.mat*.
+- The files produced in the previous two steps [extracting data](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data) and [analysing pulse waves](https://github.com/peterhcharlton/pwdb/wiki/Pulse-Wave-Analysis): *collated_data.mat*, *haemodynamic_params.mat*, and *pulse_wave_params.mat*.
 - The Matlab &reg; script for exporting the database: *export_pwdb.m*
 - The Matlab &reg; script for setting the paths for post-processing: *setup_paths_for_post_processing.m*
 - An installation of Matlab &reg;
