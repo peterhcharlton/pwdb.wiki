@@ -38,5 +38,5 @@ The *import_system_chars* function imports arterial system characteristics data 
 
 ### Collating input and output data
 
-The *collate_input_and_output_data* function collates the data (now in Matlab &reg; format) from: history (*.his*), lumped parameter (*.lum*), and period-averaged data (*_period.tex*) files. These data include the simulated pulse waves. It also estimates PPG pulse waves from the simulated waves.
+The *collate_input_and_output_data* function collates the data (now in Matlab &reg; format) from: (i) input (*.mat*) files; and (ii) output - history (*.his*), lumped parameter (*.lum*), and period-averaged data (*_period.tex*) - files. These data include the simulated pulse waves. It also estimates PPG pulse waves from the simulated waves.
 
