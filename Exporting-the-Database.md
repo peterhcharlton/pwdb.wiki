@@ -2,7 +2,10 @@
 
 ## Introduction
 
-This page describes the steps taken to export the pulse wave database into several different formats to allow researchers to conduct further research using the database.
+This page describes the steps taken to export the pulse wave database into several different formats to allow researchers to conduct further research using the database. The formats provided are:
+- CSV: Comma-Separated Value format
+- WFDB: [WaveForm DataBase](https://physionet.org/tutorials/creating-records.shtml) format
+- mat: Matlab &reg; format
 
 ## Requirements
 
@@ -17,19 +20,13 @@ You will need the following in order to export the database:
 The process of extracting the simulation data is performed by running *export_pwdb.m*. To use this script:
 1. (This can be skipped if already done previously) Open the *setup_paths_for_post_processing.m*, and adjust: (i) *PATHS.shared_folder* to the path of the shared folder; and (ii) *PATHS.storage_folder* to the path of a folder in which to store the outputs.
 2. Open the *export_pwdb.m* script in Matlab &reg; on the host operating system.
-4. Run the script, specifying the number of the PWDB to be analysed (e.g. number 2). The script can be run using a command such as:
+3. Run the script, specifying the number of the PWDB to be analysed (e.g. number 2). The script can be run using a command such as:
 ```
 export_pwdb(2);
 ```
 
 The script performs the following steps:
 
-### Extracting pulse wave parameters
+### Create files containing PWs
 
-Several parameters are derived from each of the pressure and PPG pulse waves in the database. This is performed in two stages. Firstly, fiducial points are identified on each pulse wave (such as the systolic peak and dicrotic notch). Secondly, features are measured from the positions of the fiducial points (such as the pulse pressure measured between the peak and foot of the pressure wave).
-
-In addition, pulse wave velocities are calculated along several arterial paths.
-
-### Extracting haemodynamic parameters
-
-A range of haemodynamic parameters are derived from the commonly measured pulse waves (such as the brachial pressure wave, which is commonly used for assessing blood pressure).
+Files are created in CSV, WFDB and Matlab &reg; formats containing PWs at common measurement sites. These are stored in the */exported_data/PWs/* folder.
