@@ -30,3 +30,17 @@ The script performs the following steps:
 ### Create files containing PWs
 
 Files are created in CSV, WFDB and Matlab &reg; formats containing PWs at common measurement sites. These are stored in the */exported_data/PWs/* folder.
+
+### Create files containing haemodynamic parameters and pulse wave indices
+
+The haemodynamic parameters and pulse wave indices derived from each simulation are stored in the *pwdb_haemod_params.csv* and *pwdb_pw_indices.csv* files respectively.
+
+### Create files containing the model configurations
+
+The model configurations used to simulate the pulse waves for each virtual subject are stored in:
+- *pwdb_model_configs.csv*: A single file containing the global parameters (such as blood density and heart rate) for each virtual subject.
+- geometry: The geometry of each subject's arterial tree is stored in an individual file for each subject (within the */exported_data/geo/* folder.
+
+### Create a single Matlab file containing all the data
+
+In addition, a single Matlab file is created which contains all the data extracted from the simulations, called *pwdb_data.mat*. This is designed to facilitate more advanced analyses requiring multiple pulse waves.
