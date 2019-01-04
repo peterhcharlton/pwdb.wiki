@@ -4,11 +4,11 @@
 
 [**Reproducing the PW Database**](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Pulse-Wave-Database)
 
-2. [Generating the Input Files](https://github.com/peterhcharlton/pwdb/wiki/Generating-the-Input-Files)
-3. [Running the Simulations](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations)
-4. [Extracting Simulation Data](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data)
-5. [Pulse Wave Analysis](https://github.com/peterhcharlton/pwdb/wiki/Pulse-Wave-Analysis)
-6. [Exporting the Database](https://github.com/peterhcharlton/pwdb/wiki/Exporting-the-Database)
+1. [Generating the Input Files](https://github.com/peterhcharlton/pwdb/wiki/Generating-the-Input-Files)
+2. [Running the Simulations](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations)
+3. [Extracting Simulation Data](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data)
+4. [Pulse Wave Analysis](https://github.com/peterhcharlton/pwdb/wiki/Pulse-Wave-Analysis)
+5. [Exporting the Database](https://github.com/peterhcharlton/pwdb/wiki/Exporting-the-Database)
 
 [**Reproducing the Analysis**](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Analysis)
 
