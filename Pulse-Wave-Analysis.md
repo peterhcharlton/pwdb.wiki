@@ -8,19 +8,19 @@ This page describes the steps taken to analyse the simulated pulse waves. Firstl
 
 You will need the following in order to analyse the simulated pulse waves:
 - A *collated_data* file containing the PWDB data (produced in the [previous step](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data#introduction)).
-- The Matlab &reg; script for extracting the simulation data: *analyse_pwdb_waves.m*
+- The Matlab &reg; script for extracting the simulation data: *pwdb_pwa.m*
 - The Matlab &reg; script for setting the paths for post-processing: *setup_paths_for_post_processing.m*
 - The Matlab &reg; scripts analysing pulse waves: *PulseAnalyse.m* and *TTAlgorithm*
 - An installation of Matlab &reg;
 
 ## Steps
 
-The process of extracting the simulation data is performed by running *analyse_pwdb_waves.m*. To use this script:
+The process of extracting the simulation data is performed by running *pwdb_pwa.m*. To use this script:
 1. (This can be skipped if already done when [extracting simulation data](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data#steps)) Open the *setup_paths_for_post_processing.m*, and adjust: (i) *PATHS.shared_folder* to the path of the shared folder; and (ii) *PATHS.storage_folder* to the path of a folder in which to store the outputs.
-2. Open the *analyse_pwdb_waves.m* script in Matlab &reg; on the host operating system.
+2. Open the *pwdb_pwa.m* script in Matlab &reg; on the host operating system.
 4. Run the script, specifying the number of the PWDB to be analysed (e.g. number 2). The script can be run using a command such as:
 ```
-analyse_pwdb_waves(2);
+pwdb_pwa(2);
 ```
 
 The script performs the following steps:
