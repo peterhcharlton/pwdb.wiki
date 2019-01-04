@@ -39,7 +39,7 @@ The haemodynamic parameters and pulse wave indices derived from each simulation 
 
 The model configurations used to simulate the pulse waves for each virtual subject are stored in:
 - *pwdb_model_configs.csv*: A single file containing the global parameters (such as blood density and heart rate) for each virtual subject.
-- geometry: The geometry of each subject's arterial tree is stored in an individual file for each subject (within the */exported_data/geo/* folder.
+- geometry: The geometry of each subject's arterial tree is stored in an individual file for each subject (within the */exported_data/geo/* folder).
 
 ### Create a single Matlab file containing all the data
 
