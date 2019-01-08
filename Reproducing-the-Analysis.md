@@ -18,7 +18,7 @@ Broadly, the three items required to reproduce the analysis are:
 The steps required to reproduce the analysis of the Pulse Wave Database are:
 1. Create a folder in which to store the analysis of the database, called *pwdb_1*.
 2. Create a subfolder within this folder called *exported_data* (*i.e* this subfolder will have the path `.../pwdb_1/exported_data/` ).
-3. Obtain a copy of the PWDB in Matlab &reg; format from [here](https://peterhcharlton.github.io/pwdb/pwdb.html), and save it in the *exported_data* folder.
-4. 
-
-Each of these steps is described in a separate page (see links to the right).
+3. Obtain a copy of the PWDB in Matlab &reg; format from [here](https://peterhcharlton.github.io/pwdb/pwdb.html). This file is called *pwdb_data.mat*. Save it in the *exported_data* folder (*i.e.* with the path `.../pwdb_1/exported_data/pwdb_data.mat`).
+4. [optional] If you also wish to analyse how the pulse wave shape changes as it propagates through the arterial tree, then you will also need a copy of the PWDB in Matlab &reg; format with the path data, which is available [here](https://peterhcharlton.github.io/pwdb/pwdb.html). Save it in the *exported_data* folder too.
+5. Download the [pwdb code](https://github.com/peterhcharlton/pwdb/archive/master.zip), and extract the contents from this compressed folder.
+6. 
