@@ -36,6 +36,10 @@ The *ConvertHistoryFiles* function imports data from history (*.his*) and lumped
 
 The *import_system_chars* function imports arterial system characteristics data from period-averaged data (*_period.tex*) files (such as total compliance, peripheral vascular resistance, and the systemic time constant).
 
+### Importing peripheral boundary conditions
+
+The *import_peripheral_boundarys* function imports the characteristics of the peripheral Windkessel models from the input (*.mat*) files.
+
 ### Collating input and output data
 
 The *collate_input_and_output_data* function collates the data (now in Matlab &reg; format) from: (i) input (*.mat*) files; and (ii) output - history (*.his*), lumped parameter (*.lum*), and period-averaged data (*_period.tex*) - files. These data include the simulated pulse waves. It also estimates PPG pulse waves from the simulated waves.
