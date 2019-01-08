@@ -16,6 +16,9 @@ Broadly, the three items required to reproduce the analysis are:
 ## Steps
 
 The steps required to reproduce the analysis of the Pulse Wave Database are:
-1. ...
+1. Create a folder in which to store the analysis of the database, called *pwdb_1*.
+2. Create a subfolder within this folder called *exported_data* (*i.e.* this subfolder will have the path '.../pwdb_1/exported_data/' ).
+3. Obtain a copy of the PWDB in Matlab &reg; format from [here](https://peterhcharlton.github.io/pwdb/pwdb.html), and save it in the *exported_data* folder.
+4. 
 
 Each of these steps is described in a separate page (see links to the right).
