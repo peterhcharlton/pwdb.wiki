@@ -15,5 +15,5 @@
 [**Reproducing the Case Studies**](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Case-Studies)
 1. Middle Arteries
 2. PP Amplification
-3. [Cardiac Output](https://github.com/peterhcharlton/pwdb/wiki/Cardiac-Output)
+3. [Cardiac Output](https://github.com/peterhcharlton/pwdb/wiki/Cardiac-Output-Case-Study)
 4. Aortic Stiffness 
