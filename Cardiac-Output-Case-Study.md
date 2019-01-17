@@ -8,18 +8,21 @@
 
 ### Requirements
 
-You will need the following in order to export the database:
+You will need the following to reproduce the case study:
 - The *pwdb_data.mat* file produced when [exporting the database](https://github.com/peterhcharlton/pwdb/wiki/Exporting-the-Database), which contains most of the data.
 - The Matlab &reg; script for this case study: *co_case_study.m*
 - The Matlab &reg; script for setting the paths for post-processing: *setup_paths_for_post_processing.m*
 - An installation of Matlab &reg;
 
-## Steps
+### Steps
 
-The process of extracting the simulation data is performed by running *export_pwdb.m*. To use this script:
-1. (This can be skipped if already done previously) Open the *setup_paths_for_post_processing.m*, and adjust: (i) *PATHS.shared_folder* to the path of the shared folder; and (ii) *PATHS.storage_folder* to the path of a folder in which to store the outputs.
-2. Open the *export_pwdb.m* script in Matlab &reg; on the host operating system.
-3. Run the script, specifying the number of the PWDB to be analysed (e.g. number 2). The script can be run using a command such as:
+To reproduce the case study:
+1. Make a directory in which to store the data and analysis, which will be known as the *storage folder*. For instance, you might choose: *C:/Desktop/PW_studies/*
+2. Obtain the *pwdb_data.mat* file by either: (i) downloading it (see links [here](https://peterhcharlton.github.io/pwdb/pwdb.html)); or (ii) generating it yourself by [reproducing the database](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Pulse-Wave-Database) (NB: this will take a long time).
+3. Store *pwdb_data.mat* in a subdirectory of the *storage folder* named *pwdb_#*, where *#* is the number of the database. For instance, this directory might be: *C:/Desktop/PW_studies/pwdb_1/*
+4. (This can be skipped if already done previously) Open the *setup_paths_for_post_processing.m*, and adjust *PATHS.storage_folder* to the path of the storage folder (such as *C:/Desktop/PW_studies/*).
+5. Open the *co_case_study.m* script in Matlab &reg;.
+6. Run the script, specifying the number of the PWDB to be analysed (e.g. number 1). The script can be run using a command such as:
 ```
-export_pwdb(2);
+co_case_study(2);
 ```
