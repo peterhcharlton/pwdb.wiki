@@ -20,5 +20,5 @@ The steps required to reproduce the Pulse Wave Database are:
 2. [Run the simulations](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations): Simulate pulse waves for a set of virtual subjects.
 3. [Extract the database](https://github.com/peterhcharlton/pwdb/wiki/Extracting-the-Database): Extract data from the model's output files to form the database of pulse waves.
 4. [Analyse the pulse waves](https://github.com/peterhcharlton/pwdb/wiki/Analysing-the-Pulse-Waves): Perform pulse wave analysis to derive a range of feature measurements from the pulse waves.
-5. [Reproduce the case studies](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Case-Studies): The case studies which accompany the database provide a helpful introduction to using the database to perform studies of pulse wave indices and haemodynamics.
+5. [Export the database](https://github.com/peterhcharlton/pwdb/wiki/Exporting-the-Database): The database was curated and exported to different file formats for future research.
 Each of these steps is described in a separate page (see links to the right).
