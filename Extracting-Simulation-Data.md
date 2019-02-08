@@ -30,7 +30,7 @@ The *CopyFiles* function checks to see whether there are any files in the shared
 
 ### Importing pulse wave data
 
-The *ConvertHistoryFiles* function imports data from history (*.his*) and lumped parameter (*.lum*) files into Matlab &reg; format. These data include the simulated pulse waves.
+The *[ConvertHistoryFiles](https://github.com/peterhcharlton/pwdb/wiki/ConvertHistoryFiles)* function imports data from history (*.his*) and lumped parameter (*.lum*) files into Matlab &reg; format. These data include the simulated pulse waves.
 
 ### Importing arterial system characteristics data
 
