@@ -10,7 +10,7 @@ You will need the following in order to analyse the simulated pulse waves:
 - A *collated_data* file containing the PWDB data (produced in the [previous step](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data#introduction)).
 - The Matlab &reg; script for extracting the simulation data: *pwdb_pwa.m*
 - The Matlab &reg; script for setting the paths for post-processing: *setup_paths_for_post_processing.m*
-- The Matlab &reg; scripts analysing pulse waves: *PulseAnalyse.m* and *TTAlgorithm*
+- The Matlab &reg; scripts analysing pulse waves: *[PulseAnalyse.m](https://github.com/peterhcharlton/pwdb/wiki/PulseAnalyse)* and *[TTAlgorithm](https://uk.mathworks.com/matlabcentral/fileexchange/37746-ttalgorithm)*
 - An installation of Matlab &reg;
 
 ## Steps
@@ -27,9 +27,11 @@ The script performs the following steps:
 
 ### Extracting pulse wave parameters
 
-Several parameters are derived from each of the pressure and PPG pulse waves in the database. This is performed in two stages. Firstly, fiducial points are identified on each pulse wave (such as the systolic peak and dicrotic notch). Secondly, features are measured from the positions of the fiducial points (such as the pulse pressure measured between the peak and foot of the pressure wave).
+Pulse wave velocities are calculated along several arterial paths using [TTAlgorithm](https://uk.mathworks.com/matlabcentral/fileexchange/37746-ttalgorithm).
 
-In addition, pulse wave velocities are calculated along several arterial paths.
+Several parameters are derived from each of the pressure and PPG pulse waves using [PulseAnalyse](https://github.com/peterhcharlton/pwdb/wiki/PulseAnalyse). This is performed in two stages. Firstly, fiducial points are identified on each pulse wave (such as the systolic peak and dicrotic notch). Secondly, features are measured from the positions of the fiducial points (such as the pulse pressure measured between the peak and foot of the pressure wave).
+
+
 
 ### Extracting haemodynamic parameters
 
