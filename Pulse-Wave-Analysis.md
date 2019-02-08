@@ -27,9 +27,11 @@ pwdb_pwa(2);
 
 The script performs the following steps:
 
-### Extracting pulse wave parameters
+### Calculating pulse wave velocities
 
 Pulse wave velocities are calculated along several arterial paths using [TTAlgorithm](https://uk.mathworks.com/matlabcentral/fileexchange/37746-ttalgorithm).
+
+### Extracting pulse wave parameters
 
 Several parameters are derived from each of the pressure and PPG pulse waves using [PulseAnalyse](https://github.com/peterhcharlton/pwdb/wiki/PulseAnalyse). This is performed in two stages. Firstly, fiducial points are identified on each pulse wave (such as the systolic peak and dicrotic notch). Secondly, features are measured from the positions of the fiducial points (such as the pulse pressure measured between the peak and foot of the pressure wave).
 
