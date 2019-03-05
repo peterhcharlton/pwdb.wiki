@@ -8,13 +8,6 @@
 
 1. [Reproducing the Lit Review](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Lit-Review)
 2. [Creating the PW Database](https://github.com/peterhcharlton/pwdb/wiki/Creating-the-Pulse-Wave-Database)
-
-    * [Generating the Input Files](https://github.com/peterhcharlton/pwdb/wiki/Generating-the-Input-Files)
-    * [Running the Simulations](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations)
-    * [Extracting Simulation Data](https://github.com/peterhcharlton/pwdb/wiki/Extracting-Simulation-Data)
-    * [Pulse Wave Analysis](https://github.com/peterhcharlton/pwdb/wiki/Pulse-Wave-Analysis)
-    * [Exporting the Database](https://github.com/peterhcharlton/pwdb/wiki/Exporting-the-Database)
-
 3. [Reproducing the Analysis](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Analysis)
 4. [Reproducing the Case Studies](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Case-Studies)
 
