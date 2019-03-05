@@ -1,6 +1,6 @@
-# Reproducing the Pulse Wave Database
+# Creating the Pulse Wave Database
 
-This collection of wiki pages provides instructions on how to reproduce the pulse wave database. These are provided for two reasons.
+This collection of wiki pages provides instructions on how to create the pulse wave database. These are provided for two reasons.
 
 Firstly, these instructions allow other researchers to reproduce the work described in [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html), ensuring that the methodology is documented in its entirety.
 
@@ -15,7 +15,7 @@ Broadly, the three items required to reproduce the database are:
 
 ## Steps
 
-The steps required to reproduce the Pulse Wave Database are:
+The steps required to create the Pulse Wave Database are:
 1. [Generate the model input files](https://github.com/peterhcharlton/pwdb/wiki/Generating-the-Input-Files): Generate input files for the model describing the cardiovascular properties and simulation parameters.
 2. [Run the simulations](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations): Simulate pulse waves for a set of virtual subjects.
 3. [Extract the database](https://github.com/peterhcharlton/pwdb/wiki/Extracting-the-Database): Extract data from the model's output files to form the database of pulse waves.
