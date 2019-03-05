@@ -162,3 +162,23 @@ Field | Contents
 *AP* | augmentation index, calculated from: *(P2-P1)*
 *Tr* | time to reflected wave, ms, equal to P1t_c
 *IAD* | inter-arm difference in SBP, mmHg, calculated from: *SBP(right brachial) - SBP(left brachial)*
+*IADabs* | absolute inter-arm difference in SBP, mmHg
+*PWV_a* | pulse wave velocity (m/s) measured between the aortic root and iliac bifurcation
+*PWV_cf* | pulse wave velocity (m/s) measured between the carotid and femoral arteries
+*PWV_br* | pulse wave velocity (m/s) measured between the brachial and radial arteries
+*PWV_fa* | pulse wave velocity (m/s) measured between the femoral and anterior tibial (ankle) arteries
+*svr* | systemic vascular resistance (10^6 Pa s / m3)
+*dia_asc_a* | ascending aorta diameter (mm)
+*dia_desc_thor_a* | descending thoracic aorta diameter (mm)
+*dia_abd_a* | abdominal aorta diameter (mm)
+*dia_car* | carotid diameter (mm)
+*len_prox_a* | length of proximal aorta (mm)
+*RI* | reflection index, measured from the left digital PPG
+*SI* | stiffness index (m/s), measured from the left digital PPG, assuming a height of 1.75m
+*AGI_mod* | modified ageing index, measured from the left digital PPG
+*pvr* | peripheral vascular resistance (Pa s / m3)
+*pvc* | total compliance (m3 / Pa)
+*pvc_iw* | impedance-weighted peripheral compliance (m3 / Pa)
+*ac* | total arterial compliance (m3 / Pa)
+*c* | total compliance (m3 / Pa)
+*tau* | time constant (s)
