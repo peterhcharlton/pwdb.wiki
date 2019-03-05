@@ -40,3 +40,9 @@ Variable | Contents
 *pvc_SD* | The number of standard deviations of the PVC scaling factor away from the age-specific baseline value, for each virtual subject.
 *p_out* | The outflow blood pressure (Pout) prescribed for each virtual subject, measured in Pascals (Pa).
 *p_out_SD* | The number of standard deviations of the outflow blood pressure (Pout) away from the age-specific baseline value, for each virtual subject.
+*len* | The scaling factor applied to the age-specific baseline subject's proximal aortic length prescribed for each virtual subject.
+*len_SD* | The number of standard deviations of the proximal aortic length away from the age-specific baseline value, for each virtual subject.
+*dia* | The scaling factor applied to the age-specific baseline subject's larger artery diameter prescribed for each virtual subject.
+*dia_SD* | The number of standard deviations of the larger artery diameter away from the age-specific baseline value, for each virtual subject.
+*dia* | The scaling factor applied to the age-specific baseline subject's pulse wave velocity (PWV) prescribed for each virtual subject.
+*dia_SD* | The number of standard deviations of the pulse wave velocity (PWV) away from the age-specific baseline value, for each virtual subject.
