@@ -96,4 +96,30 @@ Variable | Contents
 
 ## *data.waves*
 
-abc
+The *data.waves* structure contains the following fields.
+
+Field | Contents
+--- | ---
+*fs* | Wave sampling frequency, measured in Hz
+*P_#####* | Arterial blood pressure wave (P), measured in mmHg, for each virtual subject
+*U_#####* | Arterial blood flow velocity wave (U), measured in m/s, for each virtual subject
+*A_#####* | Arterial luminal area wave (A), measured in m3, for each virtual subject
+*PPG_#####* | Photoplethysmogram (PPG) wave for each virtual subject (arbitrary units)
+
+In each field name, *#####* denotes an arterial site (such as *AorticRoot*). The locations of these sites are as follows:
+
+Site | Location
+--- | ---
+*AorticRoot* | The aortic root, *i.e.* at the start of segment no. 1.
+*ThorAorta* | In the thoracic aorta, *i.e.* at the end of segment 18.
+*AbdAorta* | In the abdominal aorta, *i.e.* at the start of segment 39.
+*IliacBif* | At the iliac bifurcation (on the aortic side rather than in an iliac artery), *i.e.* at the end of segment 41.
+*Carotid* | In the left carotid artery, *i.e.* half way along segment 15.
+*SupTemporal* | At the end of the left superior temporal artery, *i.e.* at the end of segment 87.
+*SupMidCerebral* | At the end of the Left Superior Middle Cerebral artery, *i.e.* at the end of segment 72.
+*Brachial* | In the left brachial artery, at approximately the location where a brachial cuff measurement would be taken, *i.e.* three quarters of the way along the brachial artery (*i.e.* in the upper arm, segment 21).
+*Radial* | At the end of the left radial artery (*i.e.* at the wrist, segment 22).
+*Digital* | At the end of one of the left digital arteries (*i.e.* at the finger, segment 112).
+*CommonIliac* | Half way along the left common iliac artery (segment 44).
+*Femoral* | Half way along the left femoral artery (segment 46).
+*AntTibial* | At the end of the left anterior tibial artery (*i.e.* at the ankle, segment 49).
