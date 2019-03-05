@@ -123,3 +123,25 @@ Site | Location
 *CommonIliac* | Half way along the left common iliac artery (segment 44).
 *Femoral* | Half way along the left femoral artery (segment 46).
 *AntTibial* | At the end of the left anterior tibial artery (*i.e.* at the ankle, segment 49).
+
+The *data.waves* structure also contains a structure called *onset_times*. This structure contains the pulse onset times for each pulse wave (measured in secs). This is helpful for looking at pulse wave propagation, including calculating pulse wave velocities.
+
+## *data.haemods*
+
+This structure contains the following fields, with a value for each virtual subject:
+
+> Note that some fields are followed by an abbreviation indicating arterial site:
+* *a* - aortic root
+* *b* - brachial artery
+
+Field | Contents
+---|---
+*age* | age, in years
+*HR* | heart rate, bpm
+*SV* | stroke volume, ml
+*CO* | cardiac output, l/min
+*LVET* | left ventricular ejection time (*i.e.* duration of systole), ms
+*dPdt* | maximum value of the time-derivative of the pressure wave, mmHg/s
+*PFT* | time of peak aortic flow, ms
+*RFV* | reverse flow volume, ml
+*SBP* | systolic blood pressure
