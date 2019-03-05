@@ -52,9 +52,16 @@ Variable | Contents
 
 *data.variations* fields | Contents
 --- | ---
-*param_names* contains the names of the model input parameters
-*params* contains the number of standard deviations of each parameter away from the age-specific baseline value, for each virtual subject.
+*param_names* | contains the names of the model input parameters
+*params* | contains the number of standard deviations of each parameter away from the age-specific baseline value, for each virtual subject.
 
-*data.variations* fields | Contents
+*data.desired_chars* fields | Contents
 --- | ---
-*desired_chars* | A structure containing the desired values of each of the following for each subject: *pwv_cf* carotid-femoral PWV (m/s); *pwv_fa* femoral-ankle PWV (m/s); *pwv_br* brachial-radial PWV (m/s); *dia_asc_a* diameter of the ascending aorta (mm); *dia_desc_thor_a* diameter of the descending thoracic aorta (mm); *dia_abd_a* diameter of the abdominal aorta (mm); *dia_car* diameter of the carotid artery (mm); *len_prox_a* length of the proximal aorta (mm).
+*pwv_cf* | The desired carotid-femoral PWV (m/s) values for each subject
+*pwv_fa* | The desired femoral-ankle PWV (m/s) values for each subject
+*pwv_br* | The desired brachial-radial PWV (m/s) values for each subject
+*dia_asc_a* | The desired diameter of the ascending aorta (mm) for each subject
+*dia_desc_thor_a* | The desired diameter of the descending thoracic aorta (mm) for each subject
+*dia_abd_a* | The desired diameter of the abdominal aorta (mm) for each subject
+*dia_car* | The desired diameter of the carotid artery (mm) for each subject
+*len_prox_a* | The desired length of the proximal aorta (mm) for each subject
