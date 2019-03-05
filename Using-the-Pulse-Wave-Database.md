@@ -16,4 +16,4 @@ If you use Matlab &reg; in your research then I would advise beginning with the 
 
 The database is provided in the following files:
 
-### **pwdb_data.mat**: Contains all the important data in a single Matlab &reg; file
+### pwdb_data.mat: *all the important data in a single Matlab &reg; file*
