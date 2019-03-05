@@ -2,6 +2,8 @@
 
 [**Using the PW Database**](https://github.com/peterhcharlton/pwdb/wiki/Using-the-Pulse-Wave-Database)
 
+[**Performing PW Analysis**](https://github.com/peterhcharlton/pwdb/wiki/Performing-Pulse-Wave-Analysis)
+
 [**Reproducing the PW Database**](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Pulse-Wave-Database)
 
 1. [Reproducing the Lit Review](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Lit-Review)
