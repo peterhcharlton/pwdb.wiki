@@ -2,6 +2,8 @@
 
 This page provides an overview of pwdb, a database of simulated pulse waves. Detailed technical information is available from the pages listed on the right hand side. 
 
+<span style="color:blue">*News:* This set of wiki pages is currently being prepared for the release of the Pulse Wave Database (PWDB). We hope to release the database shortly. In the meantime, the preliminary version can be accessed [here](https://peterhcharlton.github.io/pwdb/datasets.html). We apologise for any inconvenience.</span>
+
 1. <a href="#what_is">What is pwdb?</a>
 
 2. <a href="#why">Why is pwdb helpful?
