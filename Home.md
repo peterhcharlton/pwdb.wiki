@@ -1,6 +1,6 @@
 # A Database of Simulated Pulse Waves
 
-This page provides an overview of pwdb, a database of simulated pulse waves. Further information is available from the pages listed on the right hand side. 
+This page provides an overview of pwdb, a database of simulated pulse waves. Detailed technical information is available from the pages listed on the right hand side. 
 
 1. <a href="#what_is">What is pwdb?</a>
 
