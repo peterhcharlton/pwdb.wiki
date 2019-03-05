@@ -47,5 +47,7 @@ Variable | Contents
 *dia* | The scaling factor applied to the age-specific baseline subject's pulse wave velocity (PWV) prescribed for each virtual subject.
 *dia_SD* | The number of standard deviations of the pulse wave velocity (PWV) away from the age-specific baseline value, for each virtual subject.
 *age* | The age of each virtual subject (in years).
-*variations* | A structure containing two fields: *variations.params* and *variations.param_names*. * *variations.param_names* contains the names of the model input parameters. * *variations.params* contains the number of standard deviations of each parameter away from the age-specific baseline value, for each virtual subject.
+*variations* | A structure containing two fields: *variations.params* and *variations.param_names*.
+* *variations.param_names* contains the names of the model input parameters.
+* *variations.params* contains the number of standard deviations of each parameter away from the age-specific baseline value, for each virtual subject.
 *desired_chars* | A structure containing the desired values of each of the following for each subject: *pwv_cf* carotid-femoral PWV (m/s); *pwv_fa* femoral-ankle PWV (m/s); *pwv_br* brachial-radial PWV (m/s); *dia_asc_a* diameter of the ascending aorta (mm); *dia_desc_thor_a* diameter of the descending thoracic aorta (mm); *dia_abd_a* diameter of the abdominal aorta (mm); *dia_car* diameter of the carotid artery (mm); *len_prox_a* length of the proximal aorta (mm).
