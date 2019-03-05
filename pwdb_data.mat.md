@@ -152,3 +152,13 @@ Field | Contents
 *MBP_drop_ankle* | pressure drop from aortic root to anterior tibial artery, mmHg
 *SBP_diff* | brachial SBP minus aortic root SBP, mmHg
 *SMBP* | systolic minus mean blood pressure, mmHg
+*P1* | blood pressure at the time of P1, mmHg
+*P1t* | time of P1, secs
+*P2* | blood pressure at the time of P2, mmHg
+*P2t* | time of P2, secs
+*Ps* | blood pressure at systolic peak, mmHg
+*Pst* | time of systolic peak, secs
+*AI* | augmentation index, calculated from: *(P2-P1)/PP*
+*AP* | augmentation index, calculated from: *(P2-P1)*
+*Tr* | time to reflected wave, ms, equal to P1t_c
+*IAD* | inter-arm difference in SBP, mmHg, calculated from: *SBP(right brachial) - SBP(left brachial)*
