@@ -8,3 +8,5 @@ The database is available [here](https://peterhcharlton.github.io/pwdb/datasets.
 * Matlab &reg;
 * comma-separated value (CSV)
 * WaveForm Database (WFDB) format
+If you use Matlab &reg; in your research then I would advise beginning with the Matlab &reg; format of the database. This provides the data in one single (albeit large) file, and is the format used by the example Matlab &reg; scripts.
+
