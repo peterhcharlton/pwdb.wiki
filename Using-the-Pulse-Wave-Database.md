@@ -14,14 +14,14 @@ If you use Matlab &reg; in your research then I would advise beginning with the 
 
 ## File Contents
 
-The database is provided in the following files:
+The database is provided in the following files. Follow the links to find out more about the contents of each file:
 
 * **[pwdb_data.mat](pwdb_data.mat)**: all the important data in a single Matlab &reg; file.
-* **pwdb_data_w_paths.mat**: all the data in a single Matlab &reg; file, including pulse waves every 4cm from the aortic root to: (i) the finger; (ii) the foot; (iii) the brain.
-* **pwdb_haemod_params.csv**: 
-* **pwdb_model_configs.csv**: 
-* **pwdb_model_variations.csv**: 
-* **pwdb_onset_times.csv**: 
-* **pwdb_pw_indices.csv**: 
-* **geo**: A directory containing files which detail the geometry of each virtual subject (*i.e.* details such as arterial diameters and lengths).
-* **PWs**: A directory containing PWs at the most common measurement sites in the three different formats.
+* **[pwdb_data_w_paths.mat](pwdb_data_w_paths.mat)**: all the data in a single Matlab &reg; file, including pulse waves every 4cm from the aortic root to: (i) the finger; (ii) the foot; (iii) the brain.
+* **[pwdb_haemod_params.csv](pwdb_haemod_params.csv)**: 
+* **[pwdb_model_configs.csv](pwdb_model_configs.csv)**: 
+* **[pwdb_model_variations.csv](pwdb_model_variations.csv)**: 
+* **[pwdb_onset_times.csv](pwdb_onset_times.csv)**: 
+* **[pwdb_pw_indices.csv](pwdb_pw_indices.csv)**: 
+* **[geo](geo)**: A directory containing files which detail the geometry of each virtual subject (*i.e.* details such as arterial diameters and lengths).
+* **[PWs](PWs)**: A directory containing PWs at the most common measurement sites in the three different formats.
