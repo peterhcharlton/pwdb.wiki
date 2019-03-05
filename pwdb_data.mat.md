@@ -78,4 +78,9 @@ Variable | Contents
 *data.constants* fields | Contents
 --- | ---
 *k* | The values of k1, k2 and k3 used in the equation describing arterial stiffness (*Eh*), for each virtual subject
-*rho* | Blood density (kg/m^3) for each virtual subject
+*rho* | Blood density (kg/m3) for each virtual subject
+*gamma_b0* | The value of *b0* used in the equation describing arterial wall viscosity, for each virtual subject
+*gamma_b1* | The value of *b1* used in the equation describing arterial wall viscosity, for each virtual subject
+*mu* | Blood viscosity (Pa s) for each virtual subject
+*alpha* | The viscosity profile coefficient (unitless) for each virtual subject
+*p_drop* | The assumed drop in mean arterial blood pressure from the aortic root to the periphery for each virtual subject
