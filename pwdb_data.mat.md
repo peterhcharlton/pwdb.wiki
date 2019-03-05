@@ -65,3 +65,17 @@ Variable | Contents
 *dia_abd_a* | The desired diameter of the abdominal aorta (mm) for each subject
 *dia_car* | The desired diameter of the carotid artery (mm) for each subject
 *len_prox_a* | The desired length of the proximal aorta (mm) for each subject
+
+*data.network* fields | Contents
+--- | ---
+*segment_name* | The names of each of the 116 arterial segments used in the model
+*inlet_node* | The inlet nodes of each of the 116 arterial segments, for each virtual subject
+*outlet_node* | The outlet nodes of each of the 116 arterial segments, for each virtual subject
+*length* | The lengths of each of the 116 arterial segments, for each virtual subject (in metres)
+*inlet_radius* | The inlet radii of each of the 116 arterial segments, for each virtual subject (in metres)
+*outlet_radius* | The outlet radii of each of the 116 arterial segments, for each virtual subject (in metres)
+
+*data.constants* fields | Contents
+--- | ---
+*k* | The values of k1, k2 and k3 used in the equation describing arterial stiffness (*Eh*), for each virtual subject
+*rho* | Blood density (kg/m3) for each virtual subject
