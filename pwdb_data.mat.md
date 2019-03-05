@@ -27,4 +27,16 @@ Variable | Contents
 *lvet* | The left ventricular ejection time (LVET) prescribed for each virtual subject, measured in milliseconds (ms).
 *lvet_SD* | The number of standard deviations of the left ventricular ejection time (LVET) away from the age-specific baseline value, for each virtual subject.
 *pft* | The aortic peak flow time (PFT) prescribed for each virtual subject, measured in milliseconds (ms).
-*lvet_SD* | The number of standard deviations of the left ventricular ejection time (LVET) away from the age-specific baseline value, for each virtual subject.
+*pft_SD* | The number of standard deviations of the aortic peak flow time (PFT) away from the age-specific baseline value, for each virtual subject.
+*rfv* | The reverse flow volume (RFV) prescribed for each virtual subject, measured in millilitres (ml).
+*rfv_SD* | The number of standard deviations of the reverse flow volume (RFV) away from the age-specific baseline value, for each virtual subject.
+*dbp* | The diastolic blood pressure (DBP) prescribed for each virtual subject, measured in Pascals (Pa).
+*dbp_SD* | The number of standard deviations of the diastolic blood pressure (DBP) away from the age-specific baseline value, for each virtual subject.
+*mbp* | The mean blood pressure (MBP) prescribed for each virtual subject, measured in mmHg.
+*mbp_SD* | The number of standard deviations of the mean blood pressure (MBP) away from the age-specific baseline value, for each virtual subject.
+*pvr* | The peripheral vascular resistance (PVR) prescribed for each virtual subject, measured in *tbc*.
+*pvr_SD* | The number of standard deviations of the peripheral vascular resistance (PVR) away from the age-specific baseline value, for each virtual subject.
+*pvc* | The scaling factor applied to the baseline 25-year old's peripheral vascular compliance (PVC) prescribed for each virtual subject.
+*pvc_SD* | The number of standard deviations of the PVC scaling factor away from the age-specific baseline value, for each virtual subject.
+*p_out* | The outflow blood pressure (Pout) prescribed for each virtual subject, measured in Pascals (Pa).
+*p_out_SD* | The number of standard deviations of the outflow blood pressure (Pout) away from the age-specific baseline value, for each virtual subject.
