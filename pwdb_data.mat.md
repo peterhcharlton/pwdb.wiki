@@ -128,11 +128,10 @@ The *data.waves* structure also contains a structure called *onset_times*. This 
 
 ## *data.haemods*
 
-This structure contains the following fields, with a value for each virtual subject:
-
-> Note that some fields are followed by an abbreviation indicating arterial site:
+This structure contains the following fields, with a value for each virtual subject. Note that some fields are followed by an abbreviation indicating arterial site:
 * *a* - aortic root
 * *b* - brachial artery
+* *f* - finger
 
 Field | Contents
 ---|---
@@ -144,4 +143,12 @@ Field | Contents
 *dPdt* | maximum value of the time-derivative of the pressure wave, mmHg/s
 *PFT* | time of peak aortic flow, ms
 *RFV* | reverse flow volume, ml
-*SBP* | systolic blood pressure
+*SBP* | systolic blood pressure, mmHg
+*DBP* | diastolic blood pressure, mmHg
+*MBP* | mean blood pressure, mmHg
+*PP* | pulse pressure, mmHg
+*PP_amp* | pulse pressure amplification (*i.e* brachial PP divided by aortic root PP), ratio
+*MBP_drop_finger* | pressure drop from aortic root to digital artery, mmHg
+*MBP_drop_ankle* | pressure drop from aortic root to anterior tibial artery, mmHg
+*SBP_diff* | brachial SBP minus aortic root SBP, mmHg
+*SMBP* | systolic minus mean blood pressure, mmHg
