@@ -15,3 +15,8 @@ The contents of each of these fields are now described.
 This field contains details of the model configuration used for each virtual subject. It contains the following:
 
 * *baseline_sim_for_all*: A logical indicating which of the virtual subjects is the baseline subject (*i.e.* the 25-year old subject with all of its cardiovascular properties set to baseline values).
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
