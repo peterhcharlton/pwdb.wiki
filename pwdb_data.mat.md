@@ -78,4 +78,4 @@ Variable | Contents
 *data.constants* fields | Contents
 --- | ---
 *k* | The values of k1, k2 and k3 used in the equation describing arterial stiffness (*Eh*), for each virtual subject
-*rho* | Blood density (kg/m3) for each virtual subject
+*rho* | Blood density (kg/m^3) for each virtual subject
