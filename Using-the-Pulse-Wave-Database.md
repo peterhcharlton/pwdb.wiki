@@ -19,7 +19,7 @@ The database is provided in the following files. Follow the links to find out mo
 * **[pwdb_data.mat](pwdb_data.mat)**: all the important data in a single Matlab &reg; file.
 * **[pwdb_data_w_paths.mat](pwdb_data_w_paths.mat)**: a Matlab &reg; file containing pulse waves every 4cm from the aortic root to: (i) the finger; (ii) the foot; (iii) the brain.
 * **[pwdb_haemod_params.csv](pwdb_haemod_params.csv)**: 
-* **[pwdb_model_configs.csv](pwdb_model_configs.csv)**: 
+* **[pwdb_model_configs.csv](pwdb_model_configs.csv)**: A spreadsheet containing the prescribed model input values
 * **[pwdb_model_variations.csv](pwdb_model_variations.csv)**: A spreadsheet containing the prescribed variations in model input parameters.
 * **[pwdb_onset_times.csv](pwdb_onset_times.csv)**: A spreadsheet containing the pulse onset times for each pulse wave.
 * **[pwdb_pw_indices.csv](pwdb_pw_indices.csv)**: 
