@@ -48,14 +48,14 @@ Variable | Contents
 *dia_SD* | The number of standard deviations of the pulse wave velocity (PWV) away from the age-specific baseline value, for each virtual subject.
 *age* | The age of each virtual subject (in years).
 
-*data.config* also contains the following structures:
+*data.config* also contains several structures. The contents of these structures are listed below:
 
-*data.variations* fields | Contents
+*variations* fields | Contents
 --- | ---
 *param_names* | contains the names of the model input parameters
 *params* | contains the number of standard deviations of each parameter away from the age-specific baseline value, for each virtual subject.
 
-*data.desired_chars* fields | Contents
+*desired_chars* fields | Contents
 --- | ---
 *pwv_cf* | The desired carotid-femoral PWV (m/s) values for each subject
 *pwv_fa* | The desired femoral-ankle PWV (m/s) values for each subject
@@ -66,7 +66,7 @@ Variable | Contents
 *dia_car* | The desired diameter of the carotid artery (mm) for each subject
 *len_prox_a* | The desired length of the proximal aorta (mm) for each subject
 
-*data.network* fields | Contents
+*network* fields | Contents
 --- | ---
 *segment_name* | The names of each of the 116 arterial segments used in the model
 *inlet_node* | The inlet nodes of each of the 116 arterial segments, for each virtual subject
@@ -75,7 +75,7 @@ Variable | Contents
 *inlet_radius* | The inlet radii of each of the 116 arterial segments, for each virtual subject (in metres)
 *outlet_radius* | The outlet radii of each of the 116 arterial segments, for each virtual subject (in metres)
 
-*data.constants* fields | Contents
+*constants* fields | Contents
 --- | ---
 *k* | The values of k1, k2 and k3 used in the equation describing arterial stiffness (*Eh*), for each virtual subject
 *rho* | Blood density (kg/m3) for each virtual subject
@@ -84,3 +84,16 @@ Variable | Contents
 *mu* | Blood viscosity (Pa s) for each virtual subject
 *alpha* | The viscosity profile coefficient (unitless) for each virtual subject
 *p_drop* | The assumed drop in mean arterial blood pressure from the aortic root to the periphery for each virtual subject
+
+*system_chars* fields | Contents
+--- | ---
+*pvr* | The values of the peripheral vascular resistance (PVR), measured in Pa s / m3, for each virtual subject
+*pvc* | The values of the total compliance, measured in m3 / Pa, for each virtual subject
+*pvc_iw* | The values of the impedance-weighted peripheral compliance, measured in m3 / Pa, for each virtual subject
+*ac* | The values of the total arterial compliance, measured in m3 / Pa, for each virtual subject
+*c* | The values of the total compliance, measured in m3 / Pa, for each virtual subject
+*tau* | The time constant, measured in s, for each virtual subject
+
+## *data.waves*
+
+abc
