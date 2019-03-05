@@ -4,4 +4,7 @@ The Pulse Wave Database (PWDB) is a valuable resource for research into haemodyn
 
 ## Accessing the Pulse Wave Database
 
-The database is available [here](https://peterhcharlton.github.io/pwdb/datasets.html). It is available in three formats: Matlab &reg;, comma-separated value (CSV), and WaveForm Database (WFDB) format.
+The database is available [here](https://peterhcharlton.github.io/pwdb/datasets.html). It is available in three formats:
+* Matlab &reg;
+* comma-separated value (CSV)
+* WaveForm Database (WFDB) format
