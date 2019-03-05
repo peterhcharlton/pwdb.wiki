@@ -18,7 +18,7 @@ This page provides an overview of pwdb, a database of simulated pulse waves. Det
 
 ## What is pwdb?
 
-pwdb is a database of simulated pulse waves designed to be representative of healthy adults aged 25-75 years old. It is available in Matlab &reg;, CSV and WaveForm DataBase (WFDB) formats. It is suitable for performing *in silico* assessments of pulse wave analysis algorithms, and for gaining novel insights into arterial pulse wave haemodynamics. It is accompanied by scripts for creating the database, and analysing the resulting pulse waves. The [pwdb project website](https://peterhcharlton.github.io/pwdb/index.html) contains additional material such as [publications](http://peterhcharlton.github.io/pwdb/publications.html) arising from the project.
+pwdb is a database of simulated pulse waves designed to be representative of healthy adults aged 25-75 years old. First reported in [this article (in preparation)](https://peterhcharlton.github.io/pwdb/pwdb_article.html), it is available in Matlab &reg;, CSV and WaveForm DataBase (WFDB) formats. It is suitable for performing *in silico* assessments of pulse wave analysis algorithms, and for gaining novel insights into arterial pulse wave haemodynamics. It is accompanied by scripts for creating the database, and analysing the resulting pulse waves. The [pwdb project website](https://peterhcharlton.github.io/pwdb/index.html) contains additional material such as [publications](http://peterhcharlton.github.io/pwdb/publications.html) arising from the project.
 
 <a name="why" />
 
