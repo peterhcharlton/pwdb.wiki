@@ -3,9 +3,9 @@
 This spreadsheet contains pulse wave indices extracted from the simulated pulse waves.
 
 > Most of the column headers consist of three parts. *e.g. AorticRoot_SBP_V* states:
-> i. the measurement site (*AorticRoot*), as defined [here](pwdb_data.mat#arterial_sites))
-> ii. the variable type (*SBP*, defined below)
-> iii. whether this is a value (*V*) or a time (*T*, in secs). If no *V* or *T* suffix is provided, then it is a value.
+> * the measurement site (*AorticRoot*), as defined [here](pwdb_data.mat#arterial_sites))
+> * the variable type (*SBP*, defined below)
+> * whether this is a value (*V*) or a time (*T*, in secs). If no *V* or *T* suffix is provided, then it is a value.
 
 The variable types are:
 
