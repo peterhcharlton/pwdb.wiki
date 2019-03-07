@@ -15,5 +15,8 @@ The items required to reproduce the case studies are:
 
 ## Steps
 
-The steps required to reproduce the case studies are:
-1. 
+The three case studies can be reproduced by following the instructions for each case study:
+
+1. [Pulse Pressure Amplification Case Study](Pulse-Pressure-Amplification-Case-Study): An investigation into the determinants of pulse pressure amplification, which highlights the two main mechanisms responsible for changes in pulse pressure amplification with age.
+2. [Aortic Stiffness Case Study](Aortic-Stiffness-Case-Study): An assessment of methods for assessing aortic stiffness from the finger PPG pulse wave, with key findings to inform the design of future clinical assessments of these algorithms.
+3. [Cardiac Output Case Study](Cardiac-Output-Case-Study): An evaluation of algorithms for estimating cardiac output from arterial blood pressure waveforms, with implications for future clinical evaluations of algorithms.
