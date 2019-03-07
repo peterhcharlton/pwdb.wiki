@@ -20,5 +20,8 @@ You will need the following in order to reproduce the Pulse Wave Database:
 
 The experiment reported in [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) can be reproduced by following these steps:
 
-### 1. Reproducing the literature review
+1. [Reproducing the literature review](Reproducing-the-Lit-Review):
+2. [Creating the Pulse Wave Database](Creating-the-Pulse-Wave-Database):
+3. [Reproducing the Analysis](Reproducing-the-Analysis):
+4. [Reproducing the Case Studies](Reproducing-the-Case-Studies):
 
