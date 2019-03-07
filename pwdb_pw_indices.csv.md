@@ -26,3 +26,11 @@ Column Header | Details
 *P2V* | blood pressure at p2, in mmHg
 *PsysT* | time of the systolic peak, in secs
 *PsysV* | blood pressure at the systolic peak, in mmHg
+*PPGaT* | time of the 'a' point on the PPG, in secs (TBC...)
+*PPGaV* | PPG value at the 'a' point (when the PPG is normalised to occupy the range of zero to one)(TBC...)
+*AI* | Augmentation index, calculated from the pressure wave
+*AP* | Augmentation pressure
+*RI* | Reflection index, calculated from the PPG wave
+*PTT* | Time between the onset of the pressure wave at the aortic root, and the onset of the current pressure wave, in secs
+
+Note that PPG-derived values are only provided at peripheral sites
