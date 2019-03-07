@@ -21,8 +21,19 @@ Abbreviation | Parameter
 *PP_amp* | pulse pressure amplification, a ratio of brachial to aortic PP
 *AP* | augmentation pressure at the carotid artery, in mmHg
 *AIx* | augmentation index at the carotid artery, %
-*PVC* | peripheral vascular compliance
-*PWV* | arterial stiffness (*i.e.* pulse wave velocity)
+*Tr* | time to reflected wave at carotid artery, in ms
+*PWV_a* | pulse wave velocity (m/s) measured between the aortic root and iliac bifurcation
+*PWV_cf* | pulse wave velocity (m/s) measured between the carotid and femoral arteries
+*PWV_br* | pulse wave velocity (m/s) measured between the brachial and radial arteries
+*PWV_fa* | pulse wave velocity (m/s) measured between the femoral and anterior tibial (ankle) arteries
+*dia_asca* | ascending aorta diameter (mm)
+*dia_dta* | descending thoracic aorta diameter (mm)
+*dia_abda* | abdominal aorta diameter (mm)
+*dia_car* | carotid diameter (mm)
+*len* | length of proximal aorta (mm)
+*drop fin* | MBP drop from aortic root to digital artery, mmHg
+*drop ankle* | MBP drop from aortic root to anterior tibial artery, mmHg
+*SVR* | systemic vascular resistance (10^6 Pa s / m3)
 
 Note that some fields are followed by an abbreviation indicating arterial site:
 
