@@ -11,8 +11,9 @@ Secondly, these instructions allow other researchers to reproduce the work descr
 The items required to reproduce the case studies are:
 - [pwdb code](https://github.com/peterhcharlton/pwdb/archive/master.zip), the code used to analyse the database in the case studies.
 - [Matlab &reg;](https://uk.mathworks.com/products/matlab.html), the software for which the pwdb code is written.
+- [PWDB data in Matlab &reg; format](https://peterhcharlton.github.io/pwdb/pwdb.html), a single file containing the important data from the Pulse Wave Database.
 
 ## Steps
 
 The steps required to reproduce the case studies are:
-1. ABC: abc.
+1. 
