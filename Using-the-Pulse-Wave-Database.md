@@ -22,7 +22,7 @@ The database is provided in the following files. Follow the links to find out mo
 * **[pwdb_model_configs.csv](pwdb_model_configs.csv)**: A spreadsheet containing the prescribed model input values
 * **[pwdb_model_variations.csv](pwdb_model_variations.csv)**: A spreadsheet containing the prescribed variations in model input parameters.
 * **[pwdb_onset_times.csv](pwdb_onset_times.csv)**: A spreadsheet containing the pulse onset times for each pulse wave.
-* **[pwdb_pw_indices.csv](pwdb_pw_indices.csv)**: 
+* **[pwdb_pw_indices.csv](pwdb_pw_indices.csv)**: A spreadsheet containing pulse wave indices extracted from the simulated pulse waves.
 * **[geo](geo)**: A directory containing files which detail the geometry of each virtual subject (*i.e.* details such as arterial diameters and lengths).
 * **[PWs](PWs)**: A directory containing PWs at the most common measurement sites in the three different formats.
 
