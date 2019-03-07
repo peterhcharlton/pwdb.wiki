@@ -22,3 +22,9 @@ Field | Contents
 This subdirectory contains PWs in CSV format. The PWs are provided in a separate file for each measurement site (defined [here](pwdb_data.mat#arterial_sites)) and for each of the four pulse wave types (P, U, A and PPG).
 
 Each file contains the PWs sampled at 500Hz. The PWs for each virtual subject are presented in separate rows. Each column is a sample.
+
+## WFDB
+
+This subdirectory contains PWs in WaveForm DataBase format (as used by [PhysioNet](https://physionet.org/tutorials/creating-records.shtml)).
+
+Each *.dat* file contains all the PWs at common measurement sites for a particular virtual subject. The contents of the *.dat* files are summarised in the corresponding *.hea* files.
