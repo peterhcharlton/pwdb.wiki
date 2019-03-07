@@ -188,4 +188,4 @@ Field | Contents
 
 ## *data.pw_inds*
 
-This contains PW indices measured from PWs as described [here](pwdb_pw_inds.mat).
+This contains PW indices measured from PWs as described [here](pwdb_pw_indices.csv).
