@@ -10,18 +10,12 @@ This page provides a summary of how to reproduce the Pulse Wave Database reporte
 
 Note that if you simply want to use the Pulse Wave Database, then it can be downloaded from [here](https://peterhcharlton.github.io/pwdb/datasets.html).
 
-## Requirements
-
-You will need the following in order to reproduce the Pulse Wave Database:
-
-1. 
-
 ## Steps
 
-The experiment reported in [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) can be reproduced by following these steps:
+The experiment reported in [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) can be reproduced by following these four steps. Further details on each step are provided at the linked webpages.
 
-1. [Reproducing the literature review](Reproducing-the-Lit-Review):
-2. [Creating the Pulse Wave Database](Creating-the-Pulse-Wave-Database):
-3. [Reproducing the Analysis](Reproducing-the-Analysis):
-4. [Reproducing the Case Studies](Reproducing-the-Case-Studies):
+1. [Reproducing the literature review](Reproducing-the-Lit-Review): The analysis of the literature review which determined the model input parameters can be reproduced by following these instructions. *This step isn't strictly necessary for reproducing the pulse wave database.*
+2. [Creating the Pulse Wave Database](Creating-the-Pulse-Wave-Database): Create the database by generating input files, running the simulations, extracting data from the output files, analysing the pulse waves, and exporting the final pulse wave database.
+3. [Reproducing the Analysis](Reproducing-the-Analysis): Re-run the analysis of the pulse wave database reported in the article (with some additional analyses too).
+4. [Reproducing the Case Studies](Reproducing-the-Case-Studies): Re-run the case studies reported in the article - a useful starting point for anyone wanting to explore the database.
 
