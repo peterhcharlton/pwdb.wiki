@@ -8,3 +8,17 @@ This page provides a summary of how to reproduce the Pulse Wave Database reporte
 
 2. The experiment reported in this article can be reproduced by following the steps on this page, allowing others to understand the fine details of the experiment, and to evaluate it for themselves.
 
+Note that if you simply want to use the Pulse Wave Database, then it can be downloaded from [here](https://peterhcharlton.github.io/pwdb/datasets.html).
+
+## Requirements
+
+You will need the following in order to reproduce the Pulse Wave Database:
+
+1. 
+
+## Steps
+
+The experiment reported in [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) can be reproduced by following these steps:
+
+### 1. Reproducing the literature review
+
