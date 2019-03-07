@@ -16,3 +16,9 @@ Field | Contents
 *A_#####* | A cell containing arterial luminal area (A) waves, measured in m3, for each virtual subject
 *PPG_#####* | A cell containing Photoplethysmogram (PPG) waves for each virtual subject (arbitrary units)
 *onset_times* | The onset times of each of the PWs, measured in secs the onset time at the aortic root.
+
+## csv
+
+This subdirectory contains PWs in CSV format. The PWs are provided in a separate file for each measurement site (defined [here](pwdb_data.mat#arterial_sites)) and for each of the four pulse wave types (P, U, A and PPG).
+
+Each file contains the PWs sampled at 500Hz. The PWs for each virtual subject are presented in separate rows. Each column is a sample.
