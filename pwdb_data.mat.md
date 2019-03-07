@@ -7,6 +7,7 @@ This page provides details of the contents of the *pwdb_data.mat* file. The file
 * *data.config*: Details of the model configuration used for each virtual subject
 * *data.waves*: The simulated PWs at common measurement sites for each virtual subject
 * *data.haemods* Haemodynamic parameters extracted from PWs for each virtual subject
+* *data.pw_inds* PW indices extracted from PWs for each virtual subject
 
 The contents of each of these fields are now described.
 
@@ -184,3 +185,7 @@ Field | Contents
 *ac* | total arterial compliance (m3 / Pa)
 *c* | total compliance (m3 / Pa)
 *tau* | time constant (s)
+
+## *data.pw_inds*
+
+This contains PW indices measured from PWs as described [here](pwdb_pw_inds.mat).
