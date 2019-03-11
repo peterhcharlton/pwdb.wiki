@@ -9,7 +9,8 @@
 1. [Reproducing the Lit Review](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Lit-Review)
 2. [Creating the PW Database](https://github.com/peterhcharlton/pwdb/wiki/Creating-the-Pulse-Wave-Database)
 3. [Reproducing the Analysis](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Analysis)
-4. [Reproducing the Case Studies](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Case-Studies)
+
+[**Case Studies**](https://github.com/peterhcharlton/pwdb/wiki/Case-Studies)
 
     * [Pulse Pressure Amplification](https://github.com/peterhcharlton/pwdb/wiki/Pulse-Pressure-Amplification-Case-Study)
     * [Aortic Stiffness](https://github.com/peterhcharlton/pwdb/wiki/Aortic-Stiffness-Case-Study)
