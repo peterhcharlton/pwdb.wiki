@@ -12,6 +12,6 @@
 
 [**Case Studies**](https://github.com/peterhcharlton/pwdb/wiki/Case-Studies)
 
-    * [Pulse Pressure Amplification](https://github.com/peterhcharlton/pwdb/wiki/Pulse-Pressure-Amplification-Case-Study)
-    * [Aortic Stiffness](https://github.com/peterhcharlton/pwdb/wiki/Aortic-Stiffness-Case-Study)
-    * [Cardiac Output](https://github.com/peterhcharlton/pwdb/wiki/Cardiac-Output-Case-Study)
+* [Pulse Pressure Amplification](https://github.com/peterhcharlton/pwdb/wiki/Pulse-Pressure-Amplification-Case-Study)
+* [Aortic Stiffness](https://github.com/peterhcharlton/pwdb/wiki/Aortic-Stiffness-Case-Study)
+* [Cardiac Output](https://github.com/peterhcharlton/pwdb/wiki/Cardiac-Output-Case-Study)
