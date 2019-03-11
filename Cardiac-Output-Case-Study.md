@@ -28,4 +28,4 @@ To reproduce the case study:
 ```
 co_case_study(1);
 ```
-7. The plots showing the results of the case study should be saved in *C:/Desktop/PW_studies/pwdb_1/case_studies/*
+7. The plots showing the results of the case study should be saved in *C:/Desktop/PW_studies/pwdb_1/case_studies/* . The following plots are relevant to this case study: (i) *CO_analysis_corr_liljestrand*, and (ii) *CO_analysis_corr_rms*.
