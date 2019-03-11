@@ -1,4 +1,4 @@
-# Reproducing the Case Studies
+# Case Studies
 
 This collection of wiki pages provides instructions on how to reproduce the case studies of the pulse wave database reported in [this article](https://peterhcharlton.github.io/pwdb/pwdb_article.html). These are provided for two reasons.
 
