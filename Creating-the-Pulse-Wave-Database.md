@@ -18,7 +18,7 @@ Broadly, the three items required to reproduce the database are:
 The steps required to create the Pulse Wave Database are:
 1. [Generate the model input files](https://github.com/peterhcharlton/pwdb/wiki/Generating-the-Input-Files): Generate input files for the model describing the cardiovascular properties and simulation parameters.
 2. [Run the simulations](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations): Simulate pulse waves for a set of virtual subjects.
-3. [Extract the database](https://github.com/peterhcharlton/pwdb/wiki/Extracting-the-Database): Extract data from the model's output files to form the database of pulse waves.
-4. [Analyse the pulse waves](https://github.com/peterhcharlton/pwdb/wiki/Analysing-the-Pulse-Waves): Perform pulse wave analysis to derive a range of feature measurements from the pulse waves.
+3. [Extract the database](Extracting-Simulation-Data): Extract data from the model's output files to form the database of pulse waves.
+4. [Analyse the pulse waves](Pulse-Wave-Analysis): Perform pulse wave analysis to derive a range of feature measurements from the pulse waves.
 5. [Export the database](https://github.com/peterhcharlton/pwdb/wiki/Exporting-the-Database): The database was curated and exported to different file formats for future research.
 Each of these steps is described in a separate page (see links to the right).
