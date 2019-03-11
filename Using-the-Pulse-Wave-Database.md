@@ -30,4 +30,4 @@ The database is provided in the following files. Follow the links to find out mo
 
 If you are looking for an easy way to start using the database then the case studies provided in this [article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) might be appropriate. These case studies demonstrate the two key uses of the database, either obtaining further insight into haemodynamics, or assessing pulse wave indices.
 
-Each case study is accompanied by a Matlab &reg; script, which reproduces the analysis presented in the article. You may find it helpful to re-run one of the case studies to gain a quick understanding of how the data can be used in research. Instructions for running the scripts are provided [here](Reproducing-the-Case-Studies).
+Each case study is accompanied by a Matlab &reg; script, which reproduces the analysis presented in the article. You may find it helpful to re-run one of the case studies to gain a quick understanding of how the data can be used in research. Instructions for running the scripts are provided [here](Case-Studies).
