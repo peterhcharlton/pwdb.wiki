@@ -29,5 +29,11 @@ where the optional input argument has been omitted, meaning that all optional pa
 
 FIGURE TO BE INSERTED
 
+*The baseline aortic inflow waveform, with default properties.*
+
+The output variable, _inflow_, provides the specification of the generated inflow waveform (with values of parameters such as the heart rate, HR, and stroke volume, SV), and the values of the inflow waveform itself, specified as:
+
+- _inflow.t_: a row vector of time values
+- _inflow.v_: a row vector of inflow waveform values (ml s$^{-1}$).
 
 
