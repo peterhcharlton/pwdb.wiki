@@ -46,9 +46,11 @@ The following properties of the flow waveform can be specified, resulting in a b
 - _params.HR_ : The heart rate (bpm).
 - _params.SV_ : The stroke volume (ml).
 - _params.LVET_ : The left ventricular ejection time (ms).
-- _params.rev_flow : The amount of reverse flow (a value of &ge; 1, where 0 indicates none, 1 indicates the amount prescibed by the default template, and values > 1 produce a larger notch).
+- _params.rev_flow_ : The amount of reverse flow (a value of &ge; 1, where 0 indicates none, 1 indicates the amount prescibed by the default template, and values > 1 produce a larger notch).
 - _params.fs_ : The sampling frequency of the flow waveform (Hz).
 - _params.contractility_const_ : A multiplication factor applied to the duration of the systolic uplslope of the flow waveform, designed to model changes in contractility.
 - _params.do_plot_ : A logical indicating whether or not to plot the generated flow waveform.
 - _params.save_plot_ : A logical indicating whether or not to save the generated flow waveform.
 - _params.plot_name_ : The filename given to a saved plot.
+
+All of these properties are optional, and will revert to their default values if not specified. Additional details are now provided for those properties marked by a *.
