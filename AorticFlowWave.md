@@ -10,11 +10,24 @@ Several models of the arterial circulation require an aortic flow wave as an inp
 
 _AorticFlowWave_ can be used to obtain either:
 
-i) a baseline aortic inflow waveform, similar to those presented in \cite{O'Rourke2009}, or 
-ii) an aortic waveform with prescribed properties, such as a specific stroke volume. 
+1. a baseline aortic inflow waveform with typical properties, or 
+2. an aortic waveform with prescribed properties, such as a specific stroke volume. 
 
 _AorticFlowWave_ can be called using
 ~~~~
 inflow = AorticFlowWave(params);
 ~~~~
 where _params_ is an optional input argument, a structure of input parameters (detailed <a href="#bespoke_waves">here</a>).
+
+## Obtaining a baseline aortic inflow waveform
+
+A baseline aortic inflow waveform can be obtained using 
+~~~~
+inflow = AorticFlowWave;
+~~~~
+where the optional input argument has been omitted, meaning that all optional parameters are set to their default, baseline values. This produces the flow waveform shown below.
+
+FIGURE TO BE INSERTED
+
+
+
