@@ -105,6 +105,6 @@ In addition, the following properties determine whether a plot of the flow wave 
 - _params.save_plot_ : A logical indicating whether or not to save the generated flow waveform.
 - _params.plot_name_ : The filename given to a saved plot.
 - _params.file_path_ : The directory in which to save the plot.
-- _params.plot_multiple_ : Whether to allow multiple flow waves to be plotted on the same plot (see, for instance, [the examples](https://github.com/peterhcharlton/pwdb/wiki/AorticFlowWave#examples).
+- _params.plot_multiple_ : Whether to allow multiple flow waves to be plotted on the same plot (see, for instance, [the examples](https://github.com/peterhcharlton/pwdb/wiki/AorticFlowWave#examples)).
 
 All of these properties are optional, and will revert to their default values if not specified. Additional details are now provided for those properties marked by a *.
