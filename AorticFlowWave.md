@@ -88,15 +88,23 @@ end
 
 The following properties of the flow waveform can be specified, resulting in a bespoke flow waveform:
 
-- _params.wave_type_ : The type of flow waveform (...).
 - _params.HR_ : The heart rate (bpm).
 - _params.SV_ : The stroke volume (ml).
-- _params.LVET_ : The left ventricular ejection time (ms).
-- _params.rev_flow_ : The amount of reverse flow (a value of &ge; 1, where 0 indicates none, 1 indicates the amount prescibed by the default template, and values > 1 produce a larger notch).
+- _params.CO_ : The cardiac output (l/min).
+- _params.LVET_ : The left ventricular ejection time (secs).
+- _params.T_Peak_Flow_ : The time of peak flow (secs).
+- _params.T_dia_ : The time of the start of diastole (which is slightly later than LVET, as T_dia = LVET + duration of reverse flow)
+- _params.rev_flow_ : The amount of reverse flow (0 indicates none, 1 indicates the amount prescibed by the default template, and values > 1 produce a larger notch).
+- _params.T_ : The duration of the flow wave (i.e. 60/HR).
 - _params.fs_ : The sampling frequency of the flow waveform (Hz).
 - _params.contractility_const_ : A multiplication factor applied to the duration of the systolic uplslope of the flow waveform, designed to model changes in contractility.
+
+In addition, the following properties determine whether a plot of the flow wave is generated and saved:
+
 - _params.do_plot_ : A logical indicating whether or not to plot the generated flow waveform.
 - _params.save_plot_ : A logical indicating whether or not to save the generated flow waveform.
 - _params.plot_name_ : The filename given to a saved plot.
+- _params.file_path_ : The directory in which to save the plot.
+- _params.plot_multiple_ : Whether to allow multiple flow waves to be plotted on the same plot (see, for instance, [the examples](https://github.com/peterhcharlton/pwdb/wiki/AorticFlowWave#examples).
 
 All of these properties are optional, and will revert to their default values if not specified. Additional details are now provided for those properties marked by a *.
