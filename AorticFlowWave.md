@@ -27,7 +27,7 @@ inflow = AorticFlowWave;
 ~~~~
 where the optional input argument has been omitted, meaning that all optional parameters are set to their default, baseline values. This produces the flow waveform shown below.
 
-![Baseline Aortic Flow Wave](https://user-images.githubusercontent.com/9865941/55386018-67cb3680-5526-11e9-953f-5d66dcd7b2c0.png =100x20)
+![Baseline Aortic Flow Wave](https://user-images.githubusercontent.com/9865941/55386018-67cb3680-5526-11e9-953f-5d66dcd7b2c0.png)
 
 *The baseline aortic inflow waveform, with default properties.*
 
