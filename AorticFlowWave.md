@@ -29,7 +29,7 @@ where the optional input argument has been omitted, meaning that all optional pa
 
 ![Baseline Aortic Flow Wave](https://user-images.githubusercontent.com/9865941/55386018-67cb3680-5526-11e9-953f-5d66dcd7b2c0.png)
 
-**The baseline aortic inflow waveform, with default properties: HR = 75 bpm, SV = 83 ml, sampling frequency of 1000 Hz.**
+**The baseline aortic inflow waveform, with default properties: HR = 75 bpm, SV = 83 ml, LVET = 282 ms, sampling frequency = 1000 Hz.**
 
 The output variable, _inflow_, provides the specification of the generated inflow waveform (with values of parameters such as the heart rate, HR, and stroke volume, SV), and the values of the inflow waveform itself, specified as:
 
