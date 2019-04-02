@@ -82,8 +82,8 @@ The <a href="#vary_sv">plot shown above</a> of varying SV can be reproduced usin
 params.save_plot = true; params.plot_name = 'vary_sv'; params.plot_multiple = true;
 SVs = 50:10:100;
 for k = 1:6,
-   params.SV = SVs(k);
-   AorticFlowWave(params);
+    params.SV = SVs(k);
+    AorticFlowWave(params);
 end
 ~~~~
 
@@ -95,7 +95,7 @@ The <a href="#vary_lvet">plot shown above</a> of varying LVET can be reproduced 
 params.save_plot = true; params.plot_name = 'vary_lvet'; params.plot_multiple = true;
 LVETs = 250:20:350;
 for k = 1:6,
-   params.LVET = LVETs(k);
-   AorticFlowWave(params);
+    params.LVET = LVETs(k);
+    AorticFlowWave(params);
 end
 ~~~~
