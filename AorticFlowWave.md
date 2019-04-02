@@ -17,7 +17,7 @@ _AorticFlowWave_ can be called using
 ~~~~
 inflow = AorticFlowWave(params);
 ~~~~
-where _params_ is an optional input argument, a structure of input parameters (detailed <a href="#bespoke_waves">here</a>).
+where _params_ is an optional input argument, a structure of input parameters (detailed <a href="#input_params">here</a>).
 
 ### Obtaining a baseline aortic inflow waveform
 
@@ -36,9 +36,15 @@ The output variable, _inflow_, provides the specification of the generated inflo
 - _inflow.t_: a row vector of time values
 - _inflow.v_: a row vector of inflow waveform values (ml / s).
 
-<a name="bespoke_waves" />
+<a name="input_params" />
 
 ### Obtaining bespoke aortic inflow waveforms
+
+Bespoke aortic inflow waveforms can be obtained by specifying one of more <a href="#input_params">input parameters</a> to change them from their default values. For instance, varying the stroke volume from 50 to 100 ml (in increments of 10 ml) produces the following waveforms:
+
+![Flow Waves with varying SV](https://user-images.githubusercontent.com/9865941/55390670-98639e00-552f-11e9-9aa7-5d92fb308ed0.png)
+
+**Aortic inflow waveforms with SV varied from 50 to 100 ml.**
 
 The following properties of the flow waveform can be specified, resulting in a bespoke flow waveform:
 
