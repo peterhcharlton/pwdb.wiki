@@ -44,11 +44,13 @@ Bespoke aortic inflow waveforms can be obtained by specifying one of more <a hre
 
 ![Flow Waves with varying SV](https://user-images.githubusercontent.com/9865941/55390670-98639e00-552f-11e9-9aa7-5d92fb308ed0.png)
 
+**Aortic inflow waveforms with SV varied from 50 to 100 ml whilst LVET is held at the default value of 283 ms.**
+
 Similarly, one could adjust the left ventricular ejection time from 250 to 350 ms to produce the following waveforms (which have the SV fixed at the default value of 83 ml):
 
 ![Flow Waves with varying LVET](https://user-images.githubusercontent.com/9865941/55390928-2cce0080-5530-11e9-91c9-4cdfeef3b6fa.png)
 
-**Aortic inflow waveforms with SV varied from 50 to 100 ml.**
+**Aortic inflow waveforms with LVET varied from 250 to 350 ms whilst SV is held at the default value of 83 ml.**
 
 The following properties of the flow waveform can be specified, resulting in a bespoke flow waveform:
 
