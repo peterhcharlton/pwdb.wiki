@@ -46,16 +46,6 @@ Bespoke aortic inflow waveforms can be obtained by specifying one of more <a hre
 
 **Aortic inflow waveforms with SV varied from 50 to 100 ml whilst LVET is held at the default value of 283 ms.**
 
-This plot was produced using
-~~~~
-params.save_plot = true; params.plot_name = 'vary_sv'; params.plot_multiple = true;
-SVs = 50:10:100;
-for k = 1:6,
-params.SV = SVs(k);
-AorticFlowWave(params);
-end
-~~~~
-
 Similarly, one could adjust the left ventricular ejection time from 250 to 350 ms to produce the following waveforms (which have the SV fixed at the default value of 83 ml):
 
 ![Flow Waves with varying LVET](https://user-images.githubusercontent.com/9865941/55390928-2cce0080-5530-11e9-91c9-4cdfeef3b6fa.png)
@@ -76,3 +66,31 @@ The following properties of the flow waveform can be specified, resulting in a b
 - _params.plot_name_ : The filename given to a saved plot.
 
 All of these properties are optional, and will revert to their default values if not specified. Additional details are now provided for those properties marked by a *.
+
+## Examples
+
+### Varying Stroke Volume
+
+The plot shown above of varying SV can be reproduced using the following code:
+
+~~~~
+params.save_plot = true; params.plot_name = 'vary_sv'; params.plot_multiple = true;
+SVs = 50:10:100;
+for k = 1:6,
+params.SV = SVs(k);
+AorticFlowWave(params);
+end
+~~~~
+
+### Varying Left Ventricular Ejection Time
+
+The plot shown above of varying LVET can be reproduced using the following code:
+
+~~~~
+params.save_plot = true; params.plot_name = 'vary_lvet'; params.plot_multiple = true;
+LVETs = 250:20:350;
+for k = 1:6,
+params.LVET = LVETs(k);
+AorticFlowWave(params);
+end
+~~~~
