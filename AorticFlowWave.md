@@ -36,21 +36,24 @@ The output variable, _inflow_, provides the specification of the generated inflo
 - _inflow.t_: a row vector of time values
 - _inflow.v_: a row vector of inflow waveform values (ml / s).
 
-<a name="input_params" />
-
 ### Obtaining bespoke aortic inflow waveforms
 
 Bespoke aortic inflow waveforms can be obtained by specifying one of more <a href="#input_params">input parameters</a> to change them from their default values. For instance, varying the stroke volume from 50 to 100 ml (in increments of 10 ml) produces the following waveforms:
 
+<a name="vary_sv" />
 ![Flow Waves with varying SV](https://user-images.githubusercontent.com/9865941/55390670-98639e00-552f-11e9-9aa7-5d92fb308ed0.png)
 
 **Aortic inflow waveforms with SV varied from 50 to 100 ml whilst LVET is held at the default value of 283 ms.**
 
 Similarly, one could adjust the left ventricular ejection time from 250 to 350 ms to produce the following waveforms (which have the SV fixed at the default value of 83 ml):
 
+<a name="vary_lvet" />
 ![Flow Waves with varying LVET](https://user-images.githubusercontent.com/9865941/55390928-2cce0080-5530-11e9-91c9-4cdfeef3b6fa.png)
 
 **Aortic inflow waveforms with LVET varied from 250 to 350 ms whilst SV is held at the default value of 83 ml.**
+
+
+<a name="input_params" />
 
 The following properties of the flow waveform can be specified, resulting in a bespoke flow waveform:
 
@@ -71,7 +74,7 @@ All of these properties are optional, and will revert to their default values if
 
 ### Varying Stroke Volume
 
-The plot shown above of varying SV can be reproduced using the following code:
+The <a href="#vary_sv">plot shown above</a> of varying SV can be reproduced using the following code:
 
 ~~~~
 params.save_plot = true; params.plot_name = 'vary_sv'; params.plot_multiple = true;
@@ -84,7 +87,7 @@ end
 
 ### Varying Left Ventricular Ejection Time
 
-The plot shown above of varying LVET can be reproduced using the following code:
+The <a href="#vary_lvet">plot shown above</a> of varying LVET can be reproduced using the following code:
 
 ~~~~
 params.save_plot = true; params.plot_name = 'vary_lvet'; params.plot_multiple = true;
