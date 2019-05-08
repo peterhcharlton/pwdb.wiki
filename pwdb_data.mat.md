@@ -51,10 +51,14 @@ Variable | Contents
 
 *data.config* also contains several structures. The contents of these structures are listed below:
 
+### *data.config.variations*
+
 *variations* fields | Contents
 --- | ---
 *param_names* | contains the names of the model input parameters
 *params* | contains the number of standard deviations of each parameter away from the age-specific baseline value, for each virtual subject.
+
+### *data.config.desired_chars*
 
 *desired_chars* fields | Contents
 --- | ---
@@ -67,6 +71,8 @@ Variable | Contents
 *dia_car* | The desired diameter of the carotid artery (mm) for each subject
 *len_prox_a* | The desired length of the proximal aorta (mm) for each subject
 
+### *data.config.network*
+
 *network* fields | Contents
 --- | ---
 *segment_name* | The names of each of the 116 arterial segments used in the model
@@ -75,6 +81,8 @@ Variable | Contents
 *length* | The lengths of each of the 116 arterial segments, for each virtual subject (in metres)
 *inlet_radius* | The inlet radii of each of the 116 arterial segments, for each virtual subject (in metres)
 *outlet_radius* | The outlet radii of each of the 116 arterial segments, for each virtual subject (in metres)
+
+### *data.config.constants*
 
 *constants* fields | Contents
 --- | ---
@@ -85,6 +93,8 @@ Variable | Contents
 *mu* | Blood viscosity (Pa s) for each virtual subject
 *alpha* | The viscosity profile coefficient (unitless) for each virtual subject
 *p_drop* | The assumed drop in mean arterial blood pressure from the aortic root to the periphery for each virtual subject
+
+### *data.config.system_chars*
 
 *system_chars* fields | Contents
 --- | ---
