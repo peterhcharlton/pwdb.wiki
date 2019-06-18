@@ -18,4 +18,4 @@ The experiment reported in [this article](https://peterhcharlton.github.io/pwdb/
 2. [Creating the Pulse Wave Database](Creating-the-Pulse-Wave-Database): Create the database by generating input files, running the simulations, extracting data from the output files, analysing the pulse waves, and exporting the final pulse wave database.
 3. [Reproducing the Analysis](Reproducing-the-Analysis): Re-run the analysis of the pulse wave database reported in the article (with some additional analyses too).
 4. [Reproducing the Case Studies](Case-Studies): Re-run the case studies reported in the article - a useful starting point for anyone wanting to explore the database.
-
+5. [Reproducing the Figures in the article](Reproducing-the-Article-Figures): Use a selection of the figures created during the analysis and case studies to reproduce those in the [article](https://peterhcharlton.github.io/pwdb/pwdb_article.html).
