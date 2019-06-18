@@ -9,14 +9,18 @@ It is assumed that the previous steps outlined in [Reproducing the Pulse Wave Da
 * [*analyse_pwdb.m*](Reproducing-the-Analysis)
 * *ppamp_case_study.m*, *asi_case_study.m* and *co_case_study.m* (as described [here](Case-Studies))
 
-## Steps
+## Figures
 
-The steps required to reproduce the analysis of the Pulse Wave Database are:
-1. Create a folder in which to store the analysis of the database, called *pwdb_1*.
-2. Create a subfolder within this folder called *exported_data* (*i.e* this subfolder will have the path `.../pwdb_1/exported_data/` ).
-3. Obtain a copy of the PWDB in Matlab &reg; format from [here](https://peterhcharlton.github.io/pwdb/pwdb.html). This file is called *pwdb_data.mat*. Save it in the *exported_data* folder (*i.e.* with the path `.../pwdb_1/exported_data/pwdb_data.mat`).
-4. [optional] If you also wish to analyse how the pulse wave shape changes as it propagates through the arterial tree, then you will also need a copy of the PWDB in Matlab &reg; format with the path data (called *pwdb_data_w_paths.mat*), which is available [here](https://peterhcharlton.github.io/pwdb/pwdb.html). Save it in the *exported_data* folder too (*i.e.* with the path `.../pwdb_1/exported_data/pwdb_data_w_paths.mat`).
-5. Download the [pwdb code](https://github.com/peterhcharlton/pwdb/archive/master.zip), and extract the contents from this compressed folder.
-6. Open the *setup_paths_for_post_processing.m* script, and adjust *PATHS.storage_folder* to the path of the folder containing the *pwdb_1* folder. *e.g.* if the path of the PWDB data is `C:Desktop/pwdb_1/exported_data/pwdb_data.mat`, then the script should be modified to read: *PATHS.storage_folder = 'C:Desktop/';*
-7. Run the *analyse_pwdb.m* script using the command:
-```analyse_pwdb(1)```   (where the *1* indicates that the data are stored in *pwdb_1*). This will produce several figures and tables in the folder `.../pwdb_1/analysis/`.
+Instructions are now provided on how to reproduce each individual figure. EPS figures were used in the article.
+
+### Figure 1: The 1D model of pulse wave propagation and simulated pulse waves
+
+This figure contains the following plots, which are produced by *analyse_pwdb.m* and stored in the `.../pwdb_#/analysis/figures/` directory:
+* Aortic inflow: *waves_Q_AorticRoot_baseline*
+* Simulated waves at carotid artery: *waves_Q_Carotid_baseline*, *waves_A_Carotid_baseline*, *waves_U_Carotid_baseline*, *waves_P_Carotid_baseline*, *waves_PPG_Neck_baseline*.
+
+### Figure 2: A summary of the literature review findings
+
+This figure contains plots produced by *calculate_pwdb_input_parameters.m*, which are stored in the directory specified by `up.savefolder` within the *setup_up* function. The following plots were used:
+* Changes in parameters with age: the *changes_w_age_...* plots were used to create the sub-plots of Heart Rate to Diastolic Blood Pressure.
+* PWV vs Diameter: *Wave_speeds*
