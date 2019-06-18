@@ -23,4 +23,4 @@ This figure contains the following plots, which are produced by *analyse_pwdb.m*
 
 This figure contains plots produced by *calculate_pwdb_input_parameters.m*, which are stored in the directory specified by `up.savefolder` within the *setup_up* function. The following plots were used:
 * Changes in parameters with age: the *changes_w_age_...* plots were used to create the sub-plots of Heart Rate to Diastolic Blood Pressure.
-* PWV vs Diameter: *Wave_speeds*
+* PWV vs Diameter: *Wave_speeds* (note that to generate this plot the database configuration specified in the *setup_up* function of *calculate_pwdb_input_parameters.m* should be set to 'baseline_subjects_at_each_age').
