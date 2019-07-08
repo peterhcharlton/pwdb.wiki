@@ -24,3 +24,4 @@ The steps required to reproduce the analysis of the Pulse Wave Database are:
 6. Open the *setup_paths_for_post_processing.m* script, and adjust *PATHS.storage_folder* to the path of the folder containing the *pwdb_1* folder. *e.g.* if the path of the PWDB data is `C:Desktop/pwdb_1/exported_data/pwdb_data.mat`, then the script should be modified to read: *PATHS.storage_folder = 'C:Desktop/';*
 7. Run the *analyse_pwdb.m* script using the command:
 ```analyse_pwdb(1)```   (where the *1* indicates that the data are stored in *pwdb_1*). This will produce several figures and tables in the folder `.../pwdb_1/analysis/`.
+8. The figures and tables reported in the [article](https://peterhcharlton.github.io/pwdb/pwdb_article.html) describing the PWDB can be reproduced by following the instructions [here](https://github.com/peterhcharlton/pwdb/wiki/Reproducing-the-Article-Figures).
