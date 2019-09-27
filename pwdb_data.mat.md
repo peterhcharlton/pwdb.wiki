@@ -178,7 +178,14 @@ Field | Contents
 *IADabs* | absolute inter-arm difference in SBP, mmHg
 *PWV_a* | pulse wave velocity (m/s) measured between the aortic root and iliac bifurcation
 *PWV_cf* | pulse wave velocity (m/s) measured between the carotid and femoral arteries
+*PWV_cr* | pulse wave velocity (m/s) measured between the carotid and radial arteries
+*PWV_ca* | pulse wave velocity (m/s) measured between the carotid artery and the ankle
+*PWV_cb* | pulse wave velocity (m/s) measured between the carotid and the brachial arteries
+*PWV_bf* | pulse wave velocity (m/s) measured between the brachial and femoral arteries
 *PWV_br* | pulse wave velocity (m/s) measured between the brachial and radial arteries
+*PWV_ba* | pulse wave velocity (m/s) measured between the brachial artery and the ankle
+*PWV_rf* | pulse wave velocity (m/s) measured between the radial and femoral arteries
+*PWV_ra* | pulse wave velocity (m/s) measured between the radial artery and the ankle
 *PWV_fa* | pulse wave velocity (m/s) measured between the femoral and anterior tibial (ankle) arteries
 *svr* | systemic vascular resistance (10^6 Pa s / m3)
 *dia_asc_a* | ascending aorta diameter (mm)
