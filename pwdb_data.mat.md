@@ -176,17 +176,28 @@ Field | Contents
 *Tr* | time to reflected wave, ms, equal to P1t_c
 *IAD* | inter-arm difference in SBP, mmHg, calculated from: *SBP(right brachial) - SBP(left brachial)*
 *IADabs* | absolute inter-arm difference in SBP, mmHg
-*PWV_a* | pulse wave velocity (m/s) measured between the aortic root and iliac bifurcation
-*PWV_cf* | pulse wave velocity (m/s) measured between the carotid and femoral arteries
-*PWV_cr* | pulse wave velocity (m/s) measured between the carotid and radial arteries
-*PWV_ca* | pulse wave velocity (m/s) measured between the carotid artery and the ankle
-*PWV_cb* | pulse wave velocity (m/s) measured between the carotid and the brachial arteries
-*PWV_bf* | pulse wave velocity (m/s) measured between the brachial and femoral arteries
-*PWV_br* | pulse wave velocity (m/s) measured between the brachial and radial arteries
-*PWV_ba* | pulse wave velocity (m/s) measured between the brachial artery and the ankle
-*PWV_rf* | pulse wave velocity (m/s) measured between the radial and femoral arteries
-*PWV_ra* | pulse wave velocity (m/s) measured between the radial artery and the ankle
-*PWV_fa* | pulse wave velocity (m/s) measured between the femoral and anterior tibial (ankle) arteries
+*PWV_a* | pulse wave velocity (m/s) measured between the aortic root and iliac bifurcation (foot-to-foot between pressure waves)
+*PWV_cf* | pulse wave velocity (m/s) measured between the carotid and femoral arteries (foot-to-foot between pressure waves)
+*PWV_cr* | pulse wave velocity (m/s) measured between the carotid and radial arteries (foot-to-foot between pressure waves)
+*PWV_ca* | pulse wave velocity (m/s) measured between the carotid artery and the ankle (foot-to-foot between pressure waves)
+*PWV_cb* | pulse wave velocity (m/s) measured between the carotid and the brachial arteries (foot-to-foot between pressure waves)
+*PWV_bf* | pulse wave velocity (m/s) measured between the brachial and femoral arteries (foot-to-foot between pressure waves)
+*PWV_br* | pulse wave velocity (m/s) measured between the brachial and radial arteries (foot-to-foot between pressure waves)
+*PWV_ba* | pulse wave velocity (m/s) measured between the brachial artery and the ankle (foot-to-foot between pressure waves)
+*PWV_rf* | pulse wave velocity (m/s) measured between the radial and femoral arteries (foot-to-foot between pressure waves)
+*PWV_ra* | pulse wave velocity (m/s) measured between the radial artery and the ankle (foot-to-foot between pressure waves)
+*PWV_fa* | pulse wave velocity (m/s) measured between the femoral and anterior tibial (ankle) arteries (foot-to-foot between pressure waves)
+*PWV_a* | pulse wave velocity (m/s) measured between the aortic root and iliac bifurcation (theoretical)
+*PWV_cf* | pulse wave velocity (m/s) measured between the carotid and femoral arteries (theoretical)
+*PWV_cr* | pulse wave velocity (m/s) measured between the carotid and radial arteries (theoretical)
+*PWV_ca* | pulse wave velocity (m/s) measured between the carotid artery and the ankle (theoretical)
+*PWV_cb* | pulse wave velocity (m/s) measured between the carotid and the brachial arteries (theoretical)
+*PWV_bf* | pulse wave velocity (m/s) measured between the brachial and femoral arteries (theoretical)
+*PWV_br* | pulse wave velocity (m/s) measured between the brachial and radial arteries (theoretical)
+*PWV_ba* | pulse wave velocity (m/s) measured between the brachial artery and the ankle (theoretical)
+*PWV_rf* | pulse wave velocity (m/s) measured between the radial and femoral arteries (theoretical)
+*PWV_ra* | pulse wave velocity (m/s) measured between the radial artery and the ankle (theoretical)
+*PWV_fa* | pulse wave velocity (m/s) measured between the femoral and anterior tibial (ankle) arteries (theoretical)
 *svr* | systemic vascular resistance (10^6 Pa s / m3)
 *dia_asc_a* | ascending aorta diameter (mm)
 *dia_desc_thor_a* | descending thoracic aorta diameter (mm)
