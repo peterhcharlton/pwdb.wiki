@@ -8,6 +8,7 @@ This page provides details of the contents of the *pwdb_data.mat* file. The file
 * *data.waves*: The simulated PWs at common measurement sites for each virtual subject
 * *data.haemods* Haemodynamic parameters extracted from PWs for each virtual subject
 * *data.pw_inds* PW indices extracted from PWs for each virtual subject
+* *data.plausibility* The haemodynamic plausibility of each virtual subject
 
 The contents of each of these fields are now described.
 
@@ -217,3 +218,10 @@ Field | Contents
 ## *data.pw_inds*
 
 This contains PW indices measured from PWs as described [here](pwdb_pw_indices.csv).
+
+## *data.plausibility*
+
+This structure contains the following fields, with a value for each virtual subject. Note that some fields are followed by an abbreviation indicating arterial site:
+* *implaus_sims* - the subject numbers (_..._el_) and the cardiovascular variations used in their simulations (_..._vars_, as defined by _var_names_) which were deemed to be implausible for each plausibility criterion (brachial SBP - _SBP_b_; brachial DBP - _DBP_b_; brachial PP - _PP_b_; brachial MBP - _MBP_b_; aortic SBP - _SBP_a_; aortic PP - _PP_a_; PP amplification - _PP_amp_; these are described in [the accompanying article](https://peterhcharlton.github.io/pwdb/pwdb_article.html)).
+* *all_implaus_sims* - similar information on all of the physiologically implausible virtual subjects (rather than separated according to each plausibility criterion).
+* *plausibility_log* - a logical vector indicating whether or not each virtual subject was deemed to be physiologically plausible: 1- physiologically plausible; 0 - physiologically implausible.
