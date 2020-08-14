@@ -5,10 +5,10 @@
 This page provides details of the contents of the *pwdb_data.mat* file. The file contains a single structure called *data*, with three fields:
 
 * *[data.config](#dataconfig)*: Details of the model configuration used for each virtual subject
-* *data.waves*: The simulated PWs at common measurement sites for each virtual subject
-* *data.haemods* Haemodynamic parameters extracted from PWs for each virtual subject
-* *data.pw_inds* PW indices extracted from PWs for each virtual subject
-* *data.plausibility* The haemodynamic plausibility of each virtual subject
+* *[data.waves](#datawaves)*: The simulated PWs at common measurement sites for each virtual subject
+* *[data.haemods](#datahaemods)* Haemodynamic parameters extracted from PWs for each virtual subject
+* *[data.pw_inds](#datapw_inds)* PW indices extracted from PWs for each virtual subject
+* *[data.plausibility](#dataplausibility)* The haemodynamic plausibility of each virtual subject
 
 The contents of each of these fields are now described.
 
