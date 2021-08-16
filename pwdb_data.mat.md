@@ -129,7 +129,7 @@ Site | Location
 *AbdAorta* | In the abdominal aorta, *i.e.* at the start of segment 39.
 *IliacBif* | At the iliac bifurcation (on the aortic side rather than in an iliac artery), *i.e.* at the end of segment 41.
 *Carotid* | In the left carotid artery, *i.e.* half way along segment 15.
-*SupTemporal* | At the end of the left superior temporal artery, *i.e.* at the end of segment 87.
+*SupTemporal* | At the end of the left superior temporal artery, *i.e.* at the end of segment 87. This location was used to approximate pulse waves at the ear.
 *SupMidCerebral* | At the end of the Left Superior Middle Cerebral artery, *i.e.* at the end of segment 72.
 *Brachial* | In the left brachial artery, at approximately the location where a brachial cuff measurement would be taken, *i.e.* three quarters of the way along the brachial artery (*i.e.* in the upper arm, segment 21).
 *Radial* | At the end of the left radial artery (*i.e.* at the wrist, segment 22).
