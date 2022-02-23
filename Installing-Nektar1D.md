@@ -2,6 +2,8 @@
 
 This page provides some of my additional notes on installing Nektar1D, and should be read in conjunction with the [reference manual](http://haemod.uk/documents/nektar/ReferenceManual.pdf) as described on [this page](https://github.com/peterhcharlton/pwdb/wiki/Running-the-Simulations). Indeed, many of the notes are based on this manual.
 
+_NB: Access approval is required from [Jordi Alastruey-Arimon](http://haemod.uk/members/ja) in order to install Nektar 1D._
+
 ## Setting up a Virtual Box ##
 
 You will need an installation of Linux with which to run Nektar1D. If you already using Linux as your operating system then you will not require a Virtual Box. However, if you (for instance) use Windows or a Mac without the option to boot in Linux, then it may be helpful to run Linux through a virtual box. This section provides a few hints on installing a virtual box.
