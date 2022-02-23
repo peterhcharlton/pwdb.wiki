@@ -35,7 +35,7 @@ Mercurial was installed using:
 ```
 sudo apt-get install mercurial
 ```
-Following this, a clone of the code hosted at BitBucket was made, using login details. The BitBucket repository was cloned to `/home/<linux username>/nektar` using the following commands:
+Following this, a clone of the code hosted at BitBucket was made, using login details. NB: This requires access approval from [Jordi Alastruey-Arimon](http://haemod.uk/members/ja). The BitBucket repository was cloned to `/home/<linux username>/nektar` using the following commands:
 ```
 cd ~/home
 sudo hg clone https://<username>@bitbucket.org/JordiAlastruey/nektar
